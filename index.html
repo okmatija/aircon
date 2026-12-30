@@ -1,0 +1,1551 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Air Conditioning Report: Units, Installers (Companies House) &amp; Flat Rules</title>
+<style>
+  :root {
+    --bg: #f8f7f4;
+    --surface: #ffffff;
+    --surface-2: #f1efe9;
+    --fg: #1b1d1b;
+    --muted: #5f655e;
+    --line: #dedbd2;
+    --accent: #225c3e;
+    --accent-soft: #e6f2eb;
+    --blue: #245c94;
+    --blue-soft: #e8f1fa;
+    --amber: #9a570e;
+    --amber-soft: #fbf2e3;
+    --red: #a63228;
+    --red-soft: #fbeae8;
+    --radius: 10px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121513;
+      --surface: #1a1f1c;
+      --surface-2: #232925;
+      --fg: #e8ece8;
+      --muted: #9ba59b;
+      --line: #2f3832;
+      --accent: #4db37c;
+      --accent-soft: #1a3326;
+      --blue: #6aa9e9;
+      --blue-soft: #182a3d;
+      --amber: #e2a24a;
+      --amber-soft: #332714;
+      --red: #e5756b;
+      --red-soft: #361c1a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font: 15px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { max-width: 72rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+  header {
+    padding-bottom: 1.1rem;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 1.25rem;
+  }
+  h1 { margin: 0 0 0.35rem; font-size: clamp(1.5rem, 3vw, 2.05rem); line-height: 1.2; letter-spacing: -0.02em; }
+  .sub { margin: 0; color: var(--muted); font-size: 0.95rem; }
+  nav.toc {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin: 1rem 0 1.5rem;
+  }
+  nav.toc a {
+    display: inline-block;
+    padding: 0.35rem 0.7rem;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    color: var(--fg);
+    text-decoration: none;
+    font-size: 0.88rem;
+  }
+  nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+  h2 {
+    margin: 2.5rem 0 0.75rem;
+    font-size: 1.32rem;
+    line-height: 1.25;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--line);
+  }
+  h3 { margin: 1.6rem 0 0.5rem; font-size: 1.06rem; }
+  p { margin: 0.55rem 0; }
+  ul, ol { margin: 0.5rem 0; padding-left: 1.35rem; }
+  li { margin: 0.3rem 0; }
+  a { color: var(--accent); }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 0.88em;
+    background: var(--surface-2);
+    padding: 0.1rem 0.35rem;
+    border-radius: 4px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0.85rem;
+    margin: 1rem 0 1.4rem;
+  }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 0.9rem 1rem;
+  }
+  .card .k { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  .card .v { font-size: 1.08rem; font-weight: 700; margin: 0.2rem 0 0.25rem; }
+  .card p { margin: 0; font-size: 0.88rem; color: var(--muted); }
+  .callout {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 0.85rem 1rem;
+    margin: 1rem 0;
+  }
+  .callout.amber { border-left-color: var(--amber); background: var(--amber-soft); }
+  .callout.red { border-left-color: var(--red); background: var(--red-soft); }
+  .callout.blue { border-left-color: var(--blue); background: var(--blue-soft); }
+  .table-wrap {
+    overflow-x: auto;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    margin: 0.85rem 0 1.2rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.89rem;
+  }
+  th, td {
+    padding: 0.6rem 0.75rem;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  tr:last-child td { border-bottom: 0; }
+  th {
+    background: var(--surface-2);
+    font-weight: 600;
+    font-size: 0.82rem;
+    letter-spacing: 0.02em;
+  }
+  .badge {
+    display: inline-block;
+    padding: 0.14rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.77rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .b-green { background: var(--accent-soft); color: var(--accent); }
+  .b-blue { background: var(--blue-soft); color: var(--blue); }
+  .b-amber { background: var(--amber-soft); color: var(--amber); }
+  .b-red { background: var(--red-soft); color: var(--red); }
+  .small { font-size: 0.85rem; color: var(--muted); }
+  .diagram-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1rem;
+    margin: 1rem 0 1.3rem;
+    align-items: start;
+  }
+  .fig-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 0.85rem;
+    margin: 0.85rem 0 1.2rem;
+  }
+  .diagram-grid .fig-card { margin: 0; }
+  .fig-card svg, .fig-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+    background: #ffffff;
+    border: 1px solid var(--line);
+  }
+  .fig-card figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.84rem;
+    color: var(--muted);
+    line-height: 1.45;
+  }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.84rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>Single-Split Air Conditioning Report</h1>
+  <p class="sub">Hardware analysis (cost, room volume, noise, repairability), floorplan &amp; wall-dimension placement diagrams, dual-bedroom sizing, Companies House &amp; review vetting of London installers, and UK flat wall-bracket rules. Updated 2026-12-30.</p>
+  <nav class="toc">
+    <a href="#summary">Summary</a>
+    <a href="#sizing">1. Room Volume &amp; Sizing</a>
+    <a href="#placement">1B. Floorplan &amp; Wall Dimensions</a>
+    <a href="#two-bedrooms">1C. Cooling Both Bedrooms</a>
+    <a href="#units">2. Unit Comparison</a>
+    <a href="#noise-key">Noise Key (10-50 dB)</a>
+    <a href="#repairability">3. Fixability &amp; Parts</a>
+    <a href="#installers">4. Vetted Installers</a>
+    <a href="#gov-rules">5. Camden Rules, Precedents &amp; Lease</a>
+    <a href="#camden-precedents">Camden Precedents &amp; Real Cost</a>
+    <a href="#next-steps">6. Next Steps &amp; Quote Questions</a>
+  </nav>
+</header>
+
+<section id="summary">
+  <div class="grid">
+    <div class="card">
+      <div class="k">Best Units (Repairability + Quiet)</div>
+      <div class="v">Mitsubishi Electric MSZ-AY / Daikin Perfera</div>
+      <p>18-19 dB(A) indoor, 10+ yr UK spare-parts support, universally serviceable by any UK F-Gas engineer.</p>
+    </div>
+    <div class="card">
+      <div class="k">Top Vetted London Installers</div>
+      <div class="v">5 Long-Lived Fitters (14 - 45 yrs)</div>
+      <p>AC Solutions (44.8y), A C Direct (34.2y), Airconco (28.8y), Prime Air AC (20.0y), All Star N4 (~14.2y).</p>
+    </div>
+    <div class="card">
+      <div class="k">Realistic Installed Budget</div>
+      <div class="v">GBP 1,800 - 2,600 <span class="small">(kit+fit)</span></div>
+      <p>Single-split 3.5 kW unit + fit. <strong>Camden full-compliance all-in</strong> (planning + TM59 + BS 4142 + acoustic box + licence): <strong>~GBP 5,000 - 9,000+</strong>.</p>
+    </div>
+    <div class="card">
+      <div class="k">0% VAT Deadline (UK)</div>
+      <div class="v">31 March 2027</div>
+      <p>0% VAT reverts to 5% on 1 Apr 2027 (~GBP 100-125 difference on a GBP 2,200 job - helpful to hit, not worth rushing permissions for).</p>
+    </div>
+  </div>
+
+  <div class="callout amber">
+    <strong>Property &amp; document profile (updated from Lease, EPC &amp; Camden Search):</strong> First-floor mid-floor flat (~82 m2 total, ~3.2 m ceilings) in a ~1900 converted 4-storey corner pub (5 flats, 2 owned by the freeholder) in <strong>Camden</strong>. <strong>Confirmed NOT Listed and NOT in a Conservation Area</strong> (no general Article 4 affecting aircon). External walls are <strong>~1900 uninsulated solid brick (~35 cm)</strong> (EPC 70 C; gas boiler + underfloor heating). <strong>Lease check complete:</strong> external walls belong to the Landlord, alterations/cutting main walls are a <strong>qualified covenant</strong> ("not to be unreasonably withheld or delayed"), planning compliance is required by the lease, and you pay the Landlord's legal/surveyor fees even on refusal (Clause 22) - so sound out the managing agent informally first.
+  </div>
+</section>
+
+<!-- ===================================================================== -->
+<section id="sizing">
+  <h2>1. Room Volume &amp; Capacity Sizing (Important for 3.2 m Ceilings)</h2>
+  <p>Standard UK room-size charts assume a <strong>2.4 m ceiling</strong>. At <strong>3.2 m</strong>, your room holds <strong>33% more air volume (m3)</strong> than a standard room of the same floor area, so sizing by floor area alone risks an undersized unit that runs flat-out and loudly.</p>
+  <p><strong>Volumetric rule of thumb (UK residential):</strong> <code>Room Volume (m3) = Length x Width x Height</code>. Allow roughly <strong>175 to 180 BTU per m3</strong> (about <strong>52 W per m3</strong>) for a normal bedroom or office, rising to <strong>200-230 BTU per m3</strong> (~60-68 W/m3) for a room with large south/west sash windows, uninsulated solid brick walls, or heavy living-room heat load (TVs, PCs, multiple people). To convert BTU to kW, divide by <code>3,412</code>.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Unit Capacity</th>
+          <th>Nominal BTU/h</th>
+          <th>Room Volume Served (Baseline / Low Solar)</th>
+          <th>Room Volume Served (Sunny / Living Room)</th>
+          <th>Floor Area at 3.2 m Ceiling</th>
+          <th>Standard 2.4 m Floor Area</th>
+          <th>Typical Use Case</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>2.0 kW</strong></td>
+          <td>~7,000 BTU</td>
+          <td>up to ~38 m3</td>
+          <td>up to ~30 m3</td>
+          <td>~9 - 12 m2</td>
+          <td>~12 - 16 m2</td>
+          <td>Box room, small home office</td>
+        </tr>
+        <tr>
+          <td><strong>2.5 kW</strong></td>
+          <td>~9,000 BTU</td>
+          <td>~35 - 50 m3</td>
+          <td>~30 - 40 m3</td>
+          <td>~10 - 15 m2</td>
+          <td>~15 - 22 m2</td>
+          <td>Small-to-medium bedroom with 3.2 m ceiling</td>
+        </tr>
+        <tr>
+          <td><strong>3.5 kW</strong></td>
+          <td>~12,000 BTU</td>
+          <td>~50 - 70 m3</td>
+          <td>~40 - 55 m3</td>
+          <td>~15 - 22 m2</td>
+          <td>~22 - 30 m2</td>
+          <td>Large double bedroom, or average high-ceiling lounge</td>
+        </tr>
+        <tr>
+          <td><strong>4.2 kW</strong></td>
+          <td>~14,000 BTU</td>
+          <td>~65 - 82 m3</td>
+          <td>~52 - 65 m3</td>
+          <td>~18 - 26 m2</td>
+          <td>~27 - 35 m2</td>
+          <td>Large high-ceiling living room / sunny bedroom</td>
+        </tr>
+        <tr>
+          <td><strong>5.0 kW</strong></td>
+          <td>~17,000-18,000 BTU</td>
+          <td>~75 - 100 m3</td>
+          <td>~60 - 80 m3</td>
+          <td>~22 - 31 m2</td>
+          <td>~32 - 42 m2</td>
+          <td>Large or open-plan living/kitchen with tall sash windows</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="small"><strong>Practical note on high ceilings &amp; 1900 solid brick:</strong> Your EPC confirms the flat (~82 m2 total) has <strong>uninsulated 1900 solid brick walls</strong> and an estimated ~9,028 kWh/yr heating demand. Solid brick loses/gains heat faster than modern insulated cavity walls, so if a room is borderline between 2.5 kW and 3.5 kW (e.g. 42-50 m3), stepping up to <strong>3.5 kW</strong> is usually smarter: modern inverters throttle down to ~0.9-1.1 kW quietly at night, while giving headroom on hot afternoons. Bonus: an A+++ reversible split can also cheaply spot-heat one room on cold evenings without firing the boiler for the whole flat.</p>
+</section>
+
+<!-- ===================================================================== -->
+<section id="placement">
+  <h2>1B. Flat Floorplan, Wall Dimensions &amp; Above-the-Door Fit</h2>
+  <p>Based on your flat floorplan and measured bedroom wall sketch (<strong>320 cm ceiling</strong>, <strong>73 cm sill</strong>, <strong>90 cm corner-to-window strip</strong>, and exterior <strong>white-painted surface -> exposed brick line at 240 cm from floor</strong>), below are the layout diagrams and an explicit check on mounting <strong>above the bedroom door</strong>.</p>
+
+  <div class="diagram-grid">
+    <figure class="fig-card">
+      <svg viewBox="0 0 640 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flat floorplan schematic showing Bedroom 1, Hallway, Bedroom 2, open-door airflow path, indoor placement options A and B, and outdoor void condenser plus dual-split pipe route">
+        <rect x="0" y="0" width="640" height="500" fill="#ffffff"/>
+        <text x="16" y="24" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#1b1d1b">Flat Schematic: Placement Options, Open-Door Airflow &amp; Dual-Split Route</text>
+
+        <!-- Reception-Kitchen (top-left chamfered) -->
+        <polygon points="80,44 295,44 295,248 166,306 28,108 55,62" fill="#f7f4e4" stroke="#222" stroke-width="4"/>
+        <text x="172" y="132" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#1b1d1b">Reception-Kitchen</text>
+        <text x="172" y="148" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#555">7.90 x 5.14 m</text>
+        <rect x="196" y="205" width="94" height="22" rx="4" fill="#fbeae8" stroke="#a63228" stroke-width="1"/>
+        <text x="243" y="220" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#a63228">Door CLOSED</text>
+
+        <!-- Bathroom (top-middle) -->
+        <rect x="295" y="44" width="122" height="92" fill="#d9eef5" stroke="#222" stroke-width="4"/>
+        <text x="356" y="84" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#1b1d1b">Bathroom</text>
+        <text x="356" y="100" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" fill="#444">2.31 x 1.86 m</text>
+        <rect x="310" y="114" width="90" height="18" rx="4" fill="#fbeae8" stroke="#a63228" stroke-width="1"/>
+        <text x="355" y="127" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#a63228">Door CLOSED</text>
+
+        <!-- Bedroom 2 (top-right) -->
+        <rect x="417" y="44" width="198" height="136" fill="#f5e6b8" stroke="#222" stroke-width="4"/>
+        <text x="516" y="76" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1b1d1b">Bedroom 2</text>
+        <text x="516" y="93" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#333">3.75 x 2.82 m</text>
+        <text x="516" y="109" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#245c94">10.6 m2 | 33.8 m3</text>
+        <!-- Bedroom 2 optional dual-split indoor head -->
+        <rect x="448" y="164" width="54" height="12" rx="2" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.2"/>
+        <text x="508" y="174" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#6d28d9">Opt. 2nd head</text>
+
+        <!-- Hallway (L-shape) -->
+        <polygon points="295,136 417,136 417,180 385,180 385,260 398,274 342,302 295,248" fill="#d8c3a8" stroke="#222" stroke-width="3.5"/>
+        <text x="344" y="182" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#1b1d1b">Hallway</text>
+        <text x="344" y="197" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#333">~6.5 m2</text>
+        <text x="344" y="210" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#333">~20.8 m3</text>
+
+        <!-- Cupboard -->
+        <polygon points="295,248 342,248 358,284 312,304 295,268" fill="#e6e1d8" stroke="#222" stroke-width="2.5"/>
+        <text x="323" y="276" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#444">Cupb.</text>
+
+        <!-- Bedroom 1 (bottom angled) -->
+        <polygon points="166,306 312,304 398,274 496,422 272,482" fill="#f5e6b8" stroke="#222" stroke-width="4"/>
+        <text x="330" y="380" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#1b1d1b">Bedroom 1 (Main)</text>
+        <text x="330" y="398" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" fill="#333">4.80 x 3.51 m</text>
+        <text x="330" y="415" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#245c94">16.9 m2 | 53.9 m3</text>
+
+        <!-- Bedroom 1 Sash Window on void wall -->
+        <line x1="436" y1="331" x2="472" y2="386" stroke="#245c94" stroke-width="6"/>
+        <text x="482" y="366" font-family="system-ui,sans-serif" font-size="10" fill="#245c94">Void window</text>
+
+        <!-- Bedroom 1 Open Door gap + yellow highlight -->
+        <line x1="358" y1="288" x2="394" y2="275" stroke="#ffffff" stroke-width="6"/>
+        <line x1="358" y1="288" x2="394" y2="275" stroke="#225c3e" stroke-width="2" stroke-dasharray="4,3"/>
+        <rect x="288" y="308" width="58" height="15" rx="3" fill="#ffffff" fill-opacity="0.92" stroke="#225c3e" stroke-width="0.8"/>
+        <text x="317" y="319" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#225c3e">Door OPEN</text>
+
+        <!-- Bedroom 2 Open Door gap -->
+        <line x1="417" y1="142" x2="417" y2="174" stroke="#ffffff" stroke-width="6"/>
+        <line x1="417" y1="142" x2="417" y2="174" stroke="#225c3e" stroke-width="2" stroke-dasharray="4,3"/>
+        <rect x="424" y="128" width="58" height="15" rx="3" fill="#ffffff" fill-opacity="0.92" stroke="#225c3e" stroke-width="0.8"/>
+        <text x="453" y="139" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#225c3e">Door OPEN</text>
+
+        <!-- Indoor Unit Option A (90 cm strip on void wall) -->
+        <rect x="401" y="294" width="11" height="36" rx="2" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2" transform="rotate(-33 406 312)"/>
+        <line x1="415" y1="316" x2="482" y2="330" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="3,2"/>
+        <rect x="482" y="319" width="112" height="18" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#b91c1c" stroke-width="0.9"/>
+        <text x="538" y="331" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#b91c1c">Opt A (90 cm strip)</text>
+
+        <!-- Indoor Unit Option B (ABOVE Bedroom 1 door) -->
+        <rect x="358" y="285" width="38" height="10" rx="2" fill="#245c94" stroke="#1e3a5f" stroke-width="1.2" transform="rotate(-19 377 290)"/>
+        <rect x="190" y="336" width="152" height="17" rx="3" fill="#ffffff" fill-opacity="0.92" stroke="#245c94" stroke-width="0.9"/>
+        <text x="266" y="348" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#245c94">Opt B: Above door (best fit)</text>
+        <line x1="342" y1="336" x2="372" y2="298" stroke="#245c94" stroke-width="1.3" stroke-dasharray="3,2"/>
+
+        <!-- Inner Void Region -->
+        <polygon points="392,184 615,184 615,342 480,342 408,266 392,256" fill="#eef6f1" stroke="#225c3e" stroke-width="1.5" stroke-dasharray="5,4"/>
+        <text x="530" y="214" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#225c3e">Inner Void</text>
+        <text x="530" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#225c3e">(over ground-floor roof;</text>
+        <text x="530" y="242" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#225c3e">Flat C bedroom above)</text>
+
+        <!-- Outdoor Condenser (Green box in void) -->
+        <rect x="424" y="274" width="18" height="44" rx="3" fill="#225c3e" stroke="#123824" stroke-width="1.5" transform="rotate(-33 433 296)"/>
+        <text x="458" y="278" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#225c3e">Outdoor unit</text>
+        <text x="458" y="291" font-family="system-ui,sans-serif" font-size="9.5" fill="#225c3e">(mount LOW below sill)</text>
+
+        <!-- Dual-Split Bonus Pipe Path along Void Exterior Wall to Bedroom 2 -->
+        <path d="M 426,276 L 395,250 L 395,188 L 474,188 L 474,178" fill="none" stroke="#7c3aed" stroke-width="2.6" stroke-dasharray="6,4"/>
+        <text x="492" y="198" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#6d28d9">~4-5 m dual-split pipe</text>
+
+        <!-- Open-Door Single-Split Airflow Arrows (Bed 1 -> Hall -> Bed 2) -->
+        <path d="M 380,310 C 378,278 360,255 366,225 C 372,195 384,162 438,158" fill="none" stroke="#0284c7" stroke-width="3" stroke-dasharray="7,4"/>
+        <polygon points="444,158 433,152 434,164" fill="#0284c7"/>
+        <!-- Transfer Fan marker in Hallway -->
+        <circle cx="370" cy="236" r="11" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+        <text x="370" y="240" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#0369a1">FAN</text>
+
+        <!-- Bottom Legend -->
+        <rect x="16" y="454" width="608" height="38" rx="6" fill="#f8f7f4" stroke="#dedbd2" stroke-width="1"/>
+        <text x="26" y="470" font-family="system-ui,sans-serif" font-size="9.5" fill="#1b1d1b"><tspan font-weight="700" fill="#0284c7">Blue dashed:</tspan> Single-split open-door airflow (use quiet hallway fan to clear 1.2 m door headers).</text>
+        <text x="26" y="484" font-family="system-ui,sans-serif" font-size="9.5" fill="#1b1d1b"><tspan font-weight="700" fill="#6d28d9">Purple dashed:</tspan> Dual-split option - 1 outdoor box pipes ~4-5 m along void wall to Bed 2 (doors stay closed).</text>
+      </svg>
+      <figcaption><strong>Clean Floorplan &amp; Airflow Schematic:</strong> Shows Bedroom 1 (53.9 m3), Hallway (~20.8 m3), Bedroom 2 (33.8 m3), indoor options A &amp; B, open-door cooling airflow, and how the same inner void wall wraps straight onto Bedroom 2.</figcaption>
+    </figure>
+
+    <figure class="fig-card">
+      <img src="floorplan.jpg" alt="Annotated flat floorplan showing proposed indoor (red) and outdoor (green) air conditioning placement">
+      <figcaption><strong>Annotated Floorplan:</strong> Red mark = proposed indoor unit (90 cm strip next to door); green mark = outdoor condenser in the inner void over the ground-floor roof.</figcaption>
+    </figure>
+  </div>
+
+  <figure class="fig-card">
+    <svg viewBox="0 0 880 475" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Scale elevation diagram of Bedroom 1 interior walls and exterior void wall showing 320 cm ceiling, 73 cm sill, 90 cm gap, yellow door, 240 cm render-to-brick transition, and recommended indoor and outdoor mounting positions">
+      <rect x="0" y="0" width="880" height="475" fill="#ffffff"/>
+      <text x="18" y="24" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#1b1d1b">To-Scale Elevation Drawing (1 px = 1 cm vertical): Interior Wall / Above Door vs Exterior Void Wall</text>
+
+      <!-- ================= LEFT PANEL: INTERIOR VIEW ================= -->
+      <text x="285" y="46" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#245c94">INTERIOR VIEW (Unwrapped Corner: Door Wall + Exterior Window Wall)</text>
+
+      <!-- Wall background (shifted right so ~115 cm dimension sits cleanly outside on the left) -->
+      <rect x="82" y="70" width="133" height="320" fill="#faf9f5" stroke="#222" stroke-width="2"/>
+      <rect x="215" y="70" width="280" height="320" fill="#ffffff" stroke="#222" stroke-width="2"/>
+
+      <!-- Ceiling & Floor lines -->
+      <line x1="74" y1="70" x2="502" y2="70" stroke="#1b1d1b" stroke-width="3"/>
+      <line x1="74" y1="390" x2="502" y2="390" stroke="#1b1d1b" stroke-width="3"/>
+      <text x="415" y="86" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#555">Ceiling (320 cm)</text>
+
+      <!-- Corner line between Door Wall and Exterior Wall -->
+      <line x1="215" y1="70" x2="215" y2="390" stroke="#1b1d1b" stroke-width="2.5"/>
+      <text x="215" y="64" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#1b1d1b">Corner</text>
+
+      <!-- Yellow Bedroom Door (~83 cm wide x ~205 cm tall: y=185 to 390) -->
+      <rect x="130" y="185" width="83" height="205" fill="#fde047" stroke="#854d0e" stroke-width="2"/>
+      <text x="171" y="286" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#713f12">Bedroom</text>
+      <text x="171" y="301" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#713f12">Door</text>
+      <text x="171" y="316" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#713f12">(~205 cm)</text>
+
+      <!-- Available height above door dimension (~115 cm) placed cleanly OUTSIDE left wall -->
+      <line x1="66" y1="70" x2="66" y2="185" stroke="#225c3e" stroke-width="1.6"/>
+      <line x1="60" y1="70" x2="72" y2="70" stroke="#225c3e" stroke-width="1.6"/>
+      <line x1="60" y1="185" x2="72" y2="185" stroke="#225c3e" stroke-width="1.6"/>
+      <text x="36" y="118" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#225c3e">~115 cm</text>
+      <text x="36" y="131" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#225c3e">clear above</text>
+      <text x="36" y="143" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#225c3e">door</text>
+
+      <!-- Sash Window on exterior wall (90 cm from corner -> x=305 to 415, sill at y=317 (73cm), top ~y=105) -->
+      <rect x="305" y="105" width="110" height="212" fill="#e8f1fa" stroke="#245c94" stroke-width="2.2"/>
+      <line x1="305" y1="211" x2="415" y2="211" stroke="#245c94" stroke-width="1.5"/>
+      <text x="360" y="196" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#245c94">Sash Window</text>
+      <text x="360" y="228" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#245c94">(into void)</text>
+
+      <!-- 240 cm exterior brick transition projection line (73 + 167 = 240 cm -> y=150) -->
+      <line x1="215" y1="150" x2="305" y2="150" stroke="#16a34a" stroke-width="2.5"/>
+      <text x="260" y="144" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#15803d">240 cm (brick line)</text>
+
+      <!-- INDOOR OPTION B: Directly ABOVE the door (80 x 30 cm = 80x30 px, x=116..196, y=132..162) -->
+      <text x="148" y="101" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#245c94">BEST FIT (any width!)</text>
+      <text x="148" y="114" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8.8" fill="#444">Pipe exits right -&gt; corner</text>
+      <rect x="116" y="132" width="80" height="30" rx="4" fill="#245c94" stroke="#102a43" stroke-width="1.8"/>
+      <text x="156" y="146" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#ffffff">OPT B</text>
+      <text x="156" y="157" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8.5" fill="#dbeafe">Above Door</text>
+      <!-- Right-exit pipe into corner -> exterior -->
+      <line x1="196" y1="154" x2="217" y2="154" stroke="#16a34a" stroke-width="3"/>
+      <circle cx="217" cy="154" r="3.5" fill="#16a34a"/>
+
+      <!-- INDOOR OPTION A: In 90 cm strip above door swing (80 x 30 cm, x=221..301, y=156..186) -->
+      <rect x="221" y="156" width="80" height="30" rx="4" fill="#dc2626" fill-opacity="0.16" stroke="#b91c1c" stroke-width="1.8" stroke-dasharray="4,2"/>
+      <text x="261" y="170" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#991b1b">OPT A (Tight)</text>
+      <text x="261" y="181" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8.5" fill="#991b1b">&lt;=804 mm only</text>
+
+      <!-- Red Dimension: 90 cm corner-to-window -->
+      <line x1="215" y1="278" x2="305" y2="278" stroke="#dc2626" stroke-width="2"/>
+      <line x1="215" y1="272" x2="215" y2="284" stroke="#dc2626" stroke-width="2"/>
+      <line x1="305" y1="272" x2="305" y2="284" stroke="#dc2626" stroke-width="2"/>
+      <text x="260" y="272" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#b91c1c">90 cm</text>
+
+      <!-- Red Dimension: 73 cm floor-to-sill -->
+      <line x1="360" y1="317" x2="360" y2="390" stroke="#dc2626" stroke-width="2"/>
+      <line x1="354" y1="317" x2="366" y2="317" stroke="#dc2626" stroke-width="2"/>
+      <line x1="354" y1="390" x2="366" y2="390" stroke="#dc2626" stroke-width="2"/>
+      <text x="370" y="357" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#b91c1c">73 cm</text>
+
+      <!-- Red Dimension: 167 cm sill to brick line -->
+      <line x1="320" y1="150" x2="320" y2="317" stroke="#dc2626" stroke-width="2"/>
+      <line x1="314" y1="150" x2="326" y2="150" stroke="#dc2626" stroke-width="2"/>
+      <line x1="314" y1="317" x2="326" y2="317" stroke="#dc2626" stroke-width="2"/>
+      <text x="326" y="260" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#b91c1c">167 cm</text>
+
+      <!-- Red Dimension: 320 cm floor-to-ceiling -->
+      <line x1="458" y1="70" x2="458" y2="390" stroke="#dc2626" stroke-width="2.2"/>
+      <line x1="451" y1="70" x2="465" y2="70" stroke="#dc2626" stroke-width="2.2"/>
+      <line x1="451" y1="390" x2="465" y2="390" stroke="#dc2626" stroke-width="2.2"/>
+      <text x="466" y="232" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#b91c1c">320</text>
+      <text x="466" y="245" font-family="system-ui,sans-serif" font-size="11" font-weight="700" fill="#b91c1c">cm</text>
+
+      <!-- ================= RIGHT PANEL: EXTERIOR VOID WALL ================= -->
+      <text x="698" y="46" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#225c3e">EXTERIOR VOID WALL (Same Scale)</text>
+
+      <!-- Flat C Upstairs Floor/Joists indicator -->
+      <rect x="535" y="54" width="326" height="16" fill="#e5e7eb" stroke="#6b7280" stroke-width="1"/>
+      <text x="698" y="65" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#374151">2nd Floor Joists - Flat C Bedroom Window ~1.0-1.2 m ABOVE</text>
+
+      <!-- Exposed Brick zone (240 to 320 cm: y=70 to 150) -->
+      <rect x="535" y="70" width="326" height="80" fill="#f3d6c6" stroke="#9a3412" stroke-width="1.5"/>
+      <text x="786" y="96" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#9a3412">Exposed Brick</text>
+      <text x="786" y="110" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#9a3412">(240 - 320 cm)</text>
+
+      <!-- White-painted covering zone (0 to 240 cm: y=150 to 390) -->
+      <rect x="535" y="150" width="326" height="240" fill="#f8fafc" stroke="#64748b" stroke-width="1.5"/>
+      <line x1="535" y1="150" x2="861" y2="150" stroke="#16a34a" stroke-width="2.5"/>
+      <text x="786" y="212" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.8" font-weight="700" fill="#334155">White-painted</text>
+      <text x="786" y="225" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.8" font-weight="700" fill="#334155">surface (0 - 240 cm)</text>
+      <text x="786" y="241" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8.8" fill="#64748b">Knock test: solid render</text>
+      <text x="786" y="253" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8.8" fill="#64748b">over brick vs hollow</text>
+
+      <!-- Exterior Window Opening (x=625..710, right edge 710 leaves 151 px clear column on right!) -->
+      <rect x="625" y="105" width="85" height="212" fill="#e8f1fa" stroke="#245c94" stroke-width="2"/>
+      <text x="667" y="214" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#245c94">Window</text>
+
+      <!-- AVOID HIGH OUTDOOR BOX (y=88 to 146 in narrow <=90cm pier) -->
+      <rect x="541" y="88" width="78" height="58" rx="3" fill="#fbeae8" stroke="#a63228" stroke-width="2" stroke-dasharray="4,2"/>
+      <text x="580" y="111" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.2" font-weight="700" fill="#a63228">AVOID HIGH</text>
+      <text x="580" y="123" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8.3" fill="#a63228">Too narrow +</text>
+      <text x="580" y="134" text-anchor="middle" font-family="system-ui,sans-serif" font-size="8.3" fill="#a63228">near Flat C</text>
+
+      <!-- Pipe trunking dropping neatly from indoor core hole (~235 cm) down to low outdoor unit -->
+      <circle cx="548" cy="154" r="4" fill="#16a34a"/>
+      <line x1="548" y1="154" x2="548" y2="354" stroke="#16a34a" stroke-width="3.5"/>
+      <line x1="548" y1="354" x2="594" y2="354" stroke="#16a34a" stroke-width="3.5"/>
+      <text x="554" y="264" font-family="system-ui,sans-serif" font-size="8.8" font-weight="700" fill="#15803d">Slim pipe</text>
+      <text x="554" y="276" font-family="system-ui,sans-serif" font-size="8.8" font-weight="700" fill="#15803d">trunking +</text>
+      <text x="554" y="288" font-family="system-ui,sans-serif" font-size="8.8" font-weight="700" fill="#15803d">gravity drain</text>
+
+      <!-- RECOMMENDED LOW OUTDOOR BOX (wide 216 px box below sill so all text fits cleanly inside!) -->
+      <rect x="594" y="324" width="216" height="60" rx="4" fill="#e6f2eb" stroke="#225c3e" stroke-width="2.4"/>
+      <text x="702" y="344" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#225c3e">RECOMMENDED LOW</text>
+      <text x="702" y="358" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#1b1d1b">Below sill (resin studs into brick)</text>
+      <text x="702" y="372" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#1b1d1b">OR rubber pads on flat roof below</text>
+
+      <!-- Ground floor flat roof level (2-line caption cleanly centered inside right panel) -->
+      <line x1="528" y1="390" x2="866" y2="390" stroke="#1b1d1b" stroke-width="3"/>
+      <text x="698" y="405" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="600" fill="#333">Floor / Ground-Floor Flat Roof Level</text>
+      <text x="698" y="418" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" fill="#555">Full width for condenser + acoustic box (~3.5-4.0 m below Flat C)</text>
+
+      <!-- Footer note inside SVG (generous horizontal margin) -->
+      <rect x="18" y="432" width="844" height="32" rx="6" fill="#f8f7f4" stroke="#dedbd2" stroke-width="1"/>
+      <text x="440" y="452" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#1b1d1b"><tspan font-weight="700">Key rule:</tspan> Indoor &amp; outdoor units do NOT need to be at the same height. Indoor ABOVE DOOR + outdoor LOW BELOW SILL solves width, drainage &amp; upstairs noise.</text>
+    </svg>
+    <figcaption><strong>To-Scale Bedroom Wall Elevation &amp; Exterior Void Diagram:</strong> Drawn at 1 px = 1 cm vertical scale from your measurements. Compare indoor Option B (directly above the yellow door) against Option A (tight 90 cm strip), and see why mounting the outdoor condenser low below the window sill beats the narrow 240+ cm brick strip right underneath Flat C's upstairs bedroom window.</figcaption>
+  </figure>
+
+  <h3>Can the indoor unit be fitted directly ABOVE the bedroom door?</h3>
+  <div class="callout">
+    <strong>Yes - and in several ways it is BETTER than squeezing into the 90 cm strip!</strong>
+    <ul>
+      <li><strong>No width constraint:</strong> The wall above the yellow door continues along the full 4.80 m length of the bedroom (over the door + cupboard). With a ~205 cm door and a 320 cm ceiling, you have <strong>~110-115 cm of clear vertical height</strong> above the door frame - easily fitting any 3.5 kW or 5.0 kW unit (including wider 870-1,053 mm models or Toshiba Shorai Edge with its 100 mm side clearance).</li>
+      <li><strong>Clean, short 90-degree pipe exit (gravity drain works!):</strong> Standing in Bedroom 1 facing the door, the exterior void wall is immediately on your <strong>right</strong>. Almost every indoor unit has a right-side piping knockout: pipes + power + gravity condensate drain exit the right side, travel ~10-15 cm in slim white trunking into the corner, turn 90 degrees, and core-drill straight through the exterior brick wall into the void. Zero condensate pump needed.</li>
+      <li><strong>Lightweight wall fixing:</strong> Indoor units weigh only <strong>~10-13 kg</strong> (unlike the 35-41 kg outdoor condenser). Even if the internal partition above the door is plasterboard/lath-and-plaster, there is normally a solid timber door lintel right above the door frame (or installers fit a neat flush timber pattress / toggle anchors).</li>
+      <li><strong>Door &amp; airflow check:</strong> Mounting bottom edge at ~225-235 cm clears the door architrave comfortably, keeps the unit clear of any window curtains/blinds, and blows air straight across the 3.51 m room width (check where your bed headboard sits so cold air doesn't blow straight down onto your face - modern Mitsubishi/Daikin louvres can deflect air horizontally across the ceiling).</li>
+    </ul>
+  </div>
+
+  <h3>Indoor Fit Summary: 90 cm Strip (Option A) vs Above the Door (Option B)</h3>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Model</th>
+          <th>Indoor Width</th>
+          <th>Manual Side Clearance</th>
+          <th>Option A: 90 cm Strip</th>
+          <th>Option B: Above Door</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Daikin Comfora FTXP35 (3.5 kW)</strong></td>
+          <td>770 mm</td>
+          <td>&gt;= 50 mm left &amp; right</td>
+          <td><span class="badge b-green">Easiest fit</span> (130 mm spare)</td>
+          <td><span class="badge b-green">Fits easily</span></td>
+        </tr>
+        <tr>
+          <td><strong>Daikin Stylish FTXA35 / Mitsubishi MSZ-AY35 (3.5 kW)</strong></td>
+          <td>798 mm</td>
+          <td>50-61 mm side (rear-right pipe)</td>
+          <td><span class="badge b-green">Clean fit</span> (~41-52 mm to window; check curtain pole)</td>
+          <td><span class="badge b-green">Fits easily</span></td>
+        </tr>
+        <tr>
+          <td><strong>Daikin Perfera FTXM35A or FTXM50A (3.5 / 5.0 kW)</strong></td>
+          <td>804 mm</td>
+          <td>&gt;= 50 mm left &amp; right</td>
+          <td><span class="badge b-blue">Fits (tight on right)</span> (~46 mm to window)</td>
+          <td><span class="badge b-green">Fits easily</span></td>
+        </tr>
+        <tr>
+          <td><strong>Toshiba Shorai Edge 3.5 kW (RAS-B13)</strong></td>
+          <td>800 mm</td>
+          <td>&gt;= 100 mm left &amp; right</td>
+          <td><span class="badge b-amber">Borderline</span> (flush at 900 mm; zero curtain pole room)</td>
+          <td><span class="badge b-green">Fits easily</span> (full 100 mm clearance!)</td>
+        </tr>
+        <tr>
+          <td><strong>Mitsubishi MSZ-LN35 (890 mm), MHI SRK35ZS (870 mm), Panasonic Etherea (870 mm), Toshiba Shorai Edge 5.0 kW (1,053 mm), Daikin Comfora 5.0 kW (990 mm)</strong></td>
+          <td>870 - 1,053 mm</td>
+          <td>45 - 150 mm</td>
+          <td><span class="badge b-red">Too wide</span></td>
+          <td><span class="badge b-green">Fits easily</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="small"><strong>Exterior white-painted surface check:</strong> Knock on the white exterior wall below 240 cm from the window. If it sounds <strong>rock-solid</strong>, it is painted sand-and-cement render over the 1900 solid brick - installers simply drill through into solid brick with long <strong>M10/M12 chemical resin studs + sealed stand-off sleeves</strong> (never rawlplugs) so you can mount low below the window sill (full wall width + ~3.5-4.0 m below Flat C's window). If it sounds <strong>hollow</strong> (cladding/EWI/pipe boxing), ask the surveyor about rubber <strong>Big Foot pads on the flat roof</strong> below instead of mounting high right under Flat C's bedroom window.</p>
+</section>
+
+<!-- ===================================================================== -->
+<section id="two-bedrooms">
+  <h2>1C. Sizing to Cool BOTH Bedrooms from Bedroom 1 (Open Doors via Hallway)</h2>
+  <p>You asked whether a single indoor unit in Bedroom 1 can also cool Bedroom 2 by leaving <strong>both bedroom doors open</strong> (connected via the hallway) and keeping the Reception-Kitchen, Bathroom, and Front doors closed. Here is the exact volume calculation from your floorplan, the airflow reality, and the best hardware options.</p>
+
+  <h3>Exact Combined Volume (3.20 m ceilings)</h3>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Connected Space</th>
+          <th>Dimensions</th>
+          <th>Floor Area</th>
+          <th>Volume (at 3.20 m ceiling)</th>
+          <th>Baseline Load (~180 BTU/m3)</th>
+          <th>1900 Solid Brick Load (~200 BTU/m3)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Bedroom 1 (Main - unit location)</strong></td>
+          <td>4.80 x 3.51 m</td>
+          <td>16.85 m2</td>
+          <td><strong>53.9 m3</strong></td>
+          <td>2.84 kW</td>
+          <td>3.16 kW</td>
+        </tr>
+        <tr>
+          <td><strong>Hallway (connecting corridor)</strong></td>
+          <td>L-shaped (~est. from plan)</td>
+          <td>~6.5 m2</td>
+          <td><strong>~20.8 m3</strong></td>
+          <td>1.10 kW</td>
+          <td>1.22 kW</td>
+        </tr>
+        <tr>
+          <td><strong>Bedroom 2 (Target second room)</strong></td>
+          <td>3.75 x 2.82 m</td>
+          <td>10.58 m2</td>
+          <td><strong>33.8 m3</strong></td>
+          <td>1.78 kW</td>
+          <td>1.98 kW</td>
+        </tr>
+        <tr>
+          <td><strong>TOTAL CONNECTED ZONE</strong></td>
+          <td><strong>Bed 1 + Hall + Bed 2</strong></td>
+          <td><strong>~33.9 m2</strong></td>
+          <td><strong>~108.5 m3</strong></td>
+          <td><strong>~5.7 kW</strong></td>
+          <td><strong>~6.4 kW</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout amber">
+    <strong>Honest HVAC Physics Warning: Why you should NOT just buy a 6.0 kW unit for Bedroom 1!</strong>
+    <ul>
+      <li><strong>The 1.2 m Doorway Header Dam:</strong> Your ceilings are 3.20 m tall, but standard doors are ~2.0 m tall. That leaves a <strong>1.2-metre solid wall barrier above BOTH doorways</strong>. Cold air sinks to the floor while hot air pools in the top 1.2 m of Bedroom 2 and cannot escape easily across two doorways and an L-shaped hallway.</li>
+      <li><strong>The Thermostat Short-Cycling Trap:</strong> The indoor unit's temperature sensor sits inside Bedroom 1 (only 16.85 m2). A 5.0-6.0 kW unit cools Bedroom 1 to 19-20 C within minutes and throttles down while Bedroom 2 is still <strong>3-5 C warmer</strong>. Oversizing to 6.0 kW also gives louder minimum indoor noise (~28-32 dB), a much louder/larger outdoor condenser (bad for Camden BS 4142), and uncomfortable cold blasts when Bedroom 1's door is closed.</li>
+      <li><strong>How to actually make a 5.0 kW single split work across both rooms:</strong> Cap single-split sizing at <strong>5.0 kW</strong> (never 6.0 kW in a 16.85 m2 room), run it for 1-2 hours before bed, AND place a <strong>whisper-quiet DC floor/pedestal fan</strong> (~20 dB, e.g. MeacoFan 1056) in the hallway doorway pushing cool floor-level air from Bedroom 1 into Bedroom 2. Expect Bedroom 2 to settle ~2-3 C warmer than Bedroom 1, but noticeably cooler and much less humid (dry 22-23 C air feels dramatically better than humid 28 C air).</li>
+    </ul>
+  </div>
+
+  <h3>Wait: Look at the Floorplan - A Dual-Split (1 Outdoor Unit -> 2 Indoor Heads) Is Surprisingly Easy Here!</h3>
+  <p>Trace the outside wall of your <strong>Inner Void</strong> on the floorplan above (purple dashed line): the same exterior void wall runs directly from Bedroom 1, past the outside of the Hallway (~2.5 m), straight onto the exterior wall of <strong>Bedroom 2</strong> (~4-5 m total external pipe run). That means <strong>ONE single outdoor condenser</strong> in the exact same void spot can run <strong>two separate whisper-quiet indoor heads</strong> (3.5 kW in Bedroom 1 + 2.0 or 2.5 kW in Bedroom 2) - with the exact same ONE Camden planning application, ONE BS 4142 acoustic report, ONE acoustic enclosure, and ONE freeholder consent!</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Strategy &amp; Top Verified Models</th>
+          <th>Indoor Noise (Quiet)</th>
+          <th>Outdoor Size &amp; Noise</th>
+          <th>Kit + Fit (0% VAT est.)</th>
+          <th>Real-World Comfort &amp; Trade-Offs</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Option 1: 3.5 kW Single Split (Bedroom 1 only)</strong><br><span class="small">Mitsubishi MSZ-AY35 / Daikin Perfera FTXM35 / Toshiba Shorai Edge 3.5</span></td>
+          <td><strong>18 - 19 dB(A)</strong></td>
+          <td>780-800 mm wide<br><strong>38-47 dB(A)</strong> (incl. Night/Silent)</td>
+          <td><strong>GBP 1,800 - 2,450</strong></td>
+          <td>Best acoustics &amp; easiest Camden BS 4142 pass. Bedroom 1 ice-cool; Bedroom 2 gets minimal spillover (~1 C on hot days).</td>
+        </tr>
+        <tr>
+          <td><strong>Option 2A (Best Single-Split for 2 Rooms): Daikin Perfera FTXM50A / RXM50A (5.0 kW)</strong><br><span class="small">Open doors + quiet hallway transfer fan</span></td>
+          <td><strong>19 dB(A)</strong><br><span class="small">Uniquely stays 19 dB &amp; 804 mm wide at 5 kW!</span></td>
+          <td><strong>923 x 367 x 610 mm</strong><br>48 dB(A) + Outdoor Silent Mode</td>
+          <td><strong>GBP 2,150 - 2,750</strong></td>
+          <td><strong>Standout single-split 5 kW pick</strong> because indoor stays compact (804 mm) &amp; whisper-quiet (19 dB). Large outdoor box (mount low below sill). Doors must stay open + use hallway fan; Bed 2 stays ~2-3 C warmer than Bed 1.</td>
+        </tr>
+        <tr>
+          <td><strong>Option 2B (Compact/Quiet Outdoor 5 kW): Toshiba Shorai Edge RAS-B18 / RAS-18 (5.0 kW)</strong><br><span class="small">Open doors + hallway fan; <strong>ABOVE DOOR ONLY</strong></span></td>
+          <td>26 dB(A)<br><span class="small">Indoor is <strong>1,053 mm</strong> wide</span></td>
+          <td><strong>780 x 290 x 550 mm</strong><br>48 dB(A); Silent CDU drops up to -6 dB (~42 dB)</td>
+          <td><strong>GBP 2,100 - 2,650</strong></td>
+          <td>Very compact &amp; quiet outdoor box for Camden void, but wide indoor unit only fits above the door and indoor low fan (26 dB) is noticeably audible in a quiet bedroom.</td>
+        </tr>
+        <tr>
+          <td><strong>Avoid for 5 kW Single Split: Mitsubishi MSZ-AY50VGK / Daikin Comfora FTXP50</strong></td>
+          <td>27 - 28 dB(A)</td>
+          <td>AY50: <strong>52 dB(A)</strong> outdoor!<br>FTXP50: 990 mm indoor, 47 dB</td>
+          <td>GBP 1,950 - 2,500</td>
+          <td><span class="badge b-red">Poor bedroom/void trade-off</span> - AY50 jumps from 18 dB to 28 dB indoor and 52 dB outdoor (harder Camden acoustic pass).</td>
+        </tr>
+        <tr>
+          <td><strong>Option 3 (Best Performance for Both Bedrooms): 5.0-5.3 kW Dual-Split (1 Outdoor -> 2 Indoor Heads)</strong><br><span class="small"><strong>Mitsubishi MXZ-2F53VF</strong> (5.3 kW) + MSZ-AY35 + MSZ-AY20/25<br>or <strong>Daikin 2MXM50A</strong> (5.0 kW) + FTXM35 + FTXM20/25</span></td>
+          <td><strong>18 - 19 dB(A)</strong> in BOTH bedrooms</td>
+          <td><strong>MXZ-2F53VF: 800 x 285 x 550 mm, 37 kg, 46 dB(A)!</strong><br><span class="small">Same compact box &amp; noise as a 3.5 kW single split!</span></td>
+          <td><strong>GBP 2,900 - 3,900</strong><br><span class="small">(+GBP 800-1,200 over 5 kW single split)</span></td>
+          <td><span class="badge b-green">Strongest 2-bedroom engineering choice</span> - <strong>doors stay CLOSED</strong>, independent temperatures, 18-19 dB in both rooms, AND <strong>MXZ-2F53VF is 6 dB quieter outdoors than the AY50 single split!</strong> Same single Camden planning application &amp; acoustic box (just adds ~4-5 m external void trunking into Bedroom 2).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="small"><strong>Bottom line on cooling both bedrooms:</strong> Because Camden's fixed compliance costs (planning + TM59 + BS 4142 + acoustic box + licence = ~GBP 3,000-5,000+) are identical for 1 outdoor unit whether it feeds 1 or 2 indoor heads, ask your shortlisted installers to quote <strong>both</strong> (a) a single <strong>Daikin Perfera FTXM50A (5.0 kW)</strong> in Bedroom 1 and (b) a <strong>Mitsubishi MXZ-2F53VF / Daikin 2MXM50A dual-split</strong> feeding Bedroom 1 + Bedroom 2 along the void wall. Seeing the real GBP 900-1,300 difference side-by-side makes the decision easy.</p>
+</section>
+
+<!-- ===================================================================== -->
+<section id="units">
+  <h2>2. Aircon Unit Analysis: Cost, Capacity, Noise &amp; Fixability</h2>
+  <p>Comparison of mainstream UK single-split air-to-air heat pump (heating + cooling) models in the popular <strong>2.5 kW and 3.5 kW</strong> sizes. Prices are indicative 2026 UK figures: "Hardware only" includes 20% VAT (note: you legally need an F-Gas engineer to install it); "London installed" reflects typical single-split supply-and-install at <strong>0% VAT</strong> before 31 March 2027 (standard back-to-back bracket install, excluding scaffolding or fuse-board upgrades).</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Model (2.5 / 3.5 kW)</th>
+          <th>Hardware Kit (est. inc. 20% VAT)</th>
+          <th>London Installed (est. 0% VAT)</th>
+          <th>Max Room Volume (3.2 m ceil.)</th>
+          <th>Indoor Noise (Quiet - High)</th>
+          <th>Outdoor Noise (Nominal + Night)</th>
+          <th>Fixability &amp; Parts</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Mitsubishi Electric MSZ-AY25 / AY35</strong><br><span class="small">Mainstream quiet all-rounder; built-in Wi-Fi</span></td>
+          <td>GBP 750 - 950</td>
+          <td><strong>GBP 1,800 - 2,400</strong></td>
+          <td>2.5 kW: ~40-50 m3<br>3.5 kW: ~55-70 m3</td>
+          <td><strong>18</strong> - 45 dB(A)<br><span class="small">Quietest mainstream split</span></td>
+          <td>46 - 47 dB(A)<br><span class="small">-3 dB Night Mode</span></td>
+          <td><span class="badge b-green">Tier 1 - Best</span><br><span class="small">Universal UK parts &amp; techs</span></td>
+        </tr>
+        <tr>
+          <td><strong>Daikin Perfera FTXM25 / FTXM35</strong><br><span class="small">Upper-mid A+++; Flash Streamer; Onecta app</span></td>
+          <td>GBP 850 - 1,050</td>
+          <td><strong>GBP 1,850 - 2,450</strong></td>
+          <td>2.5 kW: ~40-50 m3<br>3.5 kW: ~55-70 m3</td>
+          <td><strong>19</strong> - 45 dB(A)</td>
+          <td>46 - 48 dB(A)<br><span class="small">Outdoor Silent Mode</span></td>
+          <td><span class="badge b-green">Tier 1 - Best</span><br><span class="small">10+ yr parts guarantee</span></td>
+        </tr>
+        <tr>
+          <td><strong>Mitsubishi Electric MSZ-LN25 / LN35</strong><br><span class="small">Designer flagship (Black/Red/Pearl); 3D i-See</span></td>
+          <td>GBP 1,050 - 1,350</td>
+          <td><strong>GBP 2,150 - 2,800+</strong></td>
+          <td>2.5 kW: ~40-50 m3<br>3.5 kW: ~55-70 m3</td>
+          <td><strong>19</strong> - 45 dB(A)</td>
+          <td>46 - 49 dB(A)<br><span class="small">Night Mode</span></td>
+          <td><span class="badge b-green">Tier 1 - Best</span><br><span class="small">Same UK parts network</span></td>
+        </tr>
+        <tr>
+          <td><strong>Daikin Sensira FTXC / Comfora FTXP</strong><br><span class="small">Entry / lower-mid Daikin value tiers</span></td>
+          <td>GBP 580 - 800</td>
+          <td><strong>GBP 1,500 - 1,950</strong></td>
+          <td>2.5 kW: ~40-50 m3<br>3.5 kW: ~55-70 m3</td>
+          <td>20 - 41 dB(A)<br><span class="small">Low fan ~26 dB(A)</span></td>
+          <td><strong>43 - 48 dB(A)</strong><br><span class="small">Natively quiet outdoor</span></td>
+          <td><span class="badge b-green">Tier 1 - Best</span><br><span class="small">Simpler, fewer sensors</span></td>
+        </tr>
+        <tr>
+          <td><strong>Mitsubishi Heavy Ind. SRK25ZS / 35ZS</strong><br><span class="small">Heavy-duty Japanese build; Jet Airflow</span></td>
+          <td>GBP 870 - 1,050</td>
+          <td><strong>GBP 1,900 - 2,250</strong></td>
+          <td>2.5 kW: ~40-50 m3<br>3.5 kW: ~55-70 m3</td>
+          <td><strong>19</strong> - 39 dB(A)</td>
+          <td>47 - 50 dB(A)</td>
+          <td><span class="badge b-blue">Tier 2 - Very Good</span><br><span class="small">Stocked by HRP/Kooltech</span></td>
+        </tr>
+        <tr>
+          <td><strong>Panasonic Etherea CS-Z25 / Z35</strong><br><span class="small">A+++; Nanoe-X odour/mould purifier; matt finishes</span></td>
+          <td>GBP 950 - 1,150</td>
+          <td><strong>GBP 2,100 - 2,450</strong></td>
+          <td>2.5 kW: ~40-50 m3<br>3.5 kW: ~55-70 m3</td>
+          <td><strong>19</strong> dB(A) Quiet<br><span class="small">Std low 25-28 dB(A)</span></td>
+          <td>46 - 48 dB(A)</td>
+          <td><span class="badge b-blue">Tier 2 - Very Good</span><br><span class="small">Huge parent; PRO network</span></td>
+        </tr>
+        <tr>
+          <td><strong>Fujitsu KM Series ASYG09KM / 12KM</strong><br><span class="small">Value Japanese option; built-in Wi-Fi</span></td>
+          <td>GBP 580 - 730</td>
+          <td><strong>GBP 1,650 - 1,900</strong></td>
+          <td>2.5 kW: ~40-50 m3<br>3.5 kW: ~55-70 m3</td>
+          <td>20 - 42 dB(A)</td>
+          <td>46 - 50 dB(A)</td>
+          <td><span class="badge b-blue">Tier 2 - Good</span><br><span class="small">Major UK trade brand</span></td>
+        </tr>
+        <tr>
+          <td><strong>Bosch Climate 3000i / 3200i</strong><br><span class="small">Sold by BOXT; hardware built by Midea OEM</span></td>
+          <td>GBP 600 - 800</td>
+          <td><strong>GBP 2,299+</strong> (BOXT)</td>
+          <td>2.6 kW: ~40-50 m3<br>3.5 kW: ~55-70 m3</td>
+          <td>20 - 37 dB(A)</td>
+          <td><strong>~55 dB(A) max</strong><br><span class="small">Silent Mode drops sharply</span></td>
+          <td><span class="badge b-amber">Tier 3 - Mixed</span><br><span class="small">Bosch UK support, Midea OEM guts</span></td>
+        </tr>
+        <tr>
+          <td><strong>ElectriQ / DIY / White-Label Online Brands</strong><br><span class="small">Appliances Direct / own-brand budget splits</span></td>
+          <td>GBP 350 - 600</td>
+          <td>Varies (many techs refuse)</td>
+          <td>Same nominal kW, lower real efficiency</td>
+          <td>Often 24 - 45+ dB(A)</td>
+          <td>Often 52 - 58+ dB(A)</td>
+          <td><span class="badge b-red">AVOID - Disposable</span><br><span class="small">Poor parts; techs refuse repair</span></td>
+        </tr>
+        <tr>
+          <td><strong>Toshiba Daiseikai 10 (2.5 / 3.5 kW)</strong><br><span class="small">Flagship A+++; twin-rotary; wood or white finish</span></td>
+          <td>GBP 1,400 - 1,900+</td>
+          <td><strong>GBP 2,500 - 3,500</strong></td>
+          <td>2.5 kW: ~40-50 m3<br>3.5 kW: ~55-70 m3</td>
+          <td><strong>19</strong> - 44 dB(A)</td>
+          <td>~44 - 46 dB(A)<br><strong>Silent Mode: ~36 - 38 dB(A)</strong></td>
+          <td><span class="badge b-blue">Tier 2 - Very Good</span><br><span class="small">Toshiba UK / Heronhill spares</span></td>
+        </tr>
+        <tr>
+          <td><strong>Toshiba Shorai Edge (2.5 / 3.5 kW)</strong><br><span class="small">Mid-high tier; 2-stage outdoor Silent Mode</span></td>
+          <td>GBP 800 - 1,150+</td>
+          <td><strong>GBP 1,700 - 2,400</strong></td>
+          <td>2.5 kW: ~40-50 m3<br>3.5 kW: ~55-70 m3</td>
+          <td><strong>19</strong> - 43 dB(A)</td>
+          <td>~44 - 48 dB(A)<br><strong>Silent Mode: ~38 dB(A)</strong></td>
+          <td><span class="badge b-blue">Tier 2 - Very Good</span><br><span class="small">Carrier-Toshiba UK parts network</span></td>
+        </tr>
+        <tr>
+          <td><strong>Toshiba Haori (2.5 / 3.5 kW)</strong><br><span class="small">Fabric-covered designer unit; outdoor Silent Mode</span></td>
+          <td>GBP 1,250 - 1,700+</td>
+          <td><strong>GBP 2,000 - 2,900</strong></td>
+          <td>2.5 kW: ~40-50 m3<br>3.5 kW: ~55-70 m3</td>
+          <td><strong>19</strong> - 43 dB(A)</td>
+          <td>~44 - 48 dB(A)<br><strong>Silent Mode: ~38 - 40 dB(A)</strong></td>
+          <td><span class="badge b-blue">Tier 2 - Very Good</span><br><span class="small">Toshiba UK / Heronhill spares</span></td>
+        </tr>
+        <tr>
+          <td><strong>Daikin Stylish FTXA / Emura FTXJ (2.5 / 3.5 kW)</strong><br><span class="small">Designer Daikin; slim profile; Onecta app</span></td>
+          <td>GBP 1,270 - 1,550+</td>
+          <td><strong>GBP 2,300 - 2,900</strong></td>
+          <td>2.5 kW: ~40-50 m3<br>3.5 kW: ~55-70 m3</td>
+          <td><strong>19</strong> - 45 dB(A)</td>
+          <td>46 - 47 dB(A)<br><strong>Silent Mode: ~43 dB(A)</strong></td>
+          <td><span class="badge b-green">Tier 1 - Best</span><br><span class="small">10+ yr Daikin UK parts guarantee</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout blue">
+    <strong>Are there even quieter outdoor options?</strong> Yes: <strong>Toshiba's</strong> residential ranges (<strong>Daiseikai 10</strong>, <strong>Shorai Edge</strong>, <strong>Haori</strong>) stand out for their deep <strong>Outdoor Silent Mode (~36-39 dB(A) at 1 m)</strong>, roughly 5-8 dB quieter at night than standard 46 dB(A) condensers (note that Silent Mode caps compressor speed, slightly reducing peak cooling/heating output while active). Alternatively, you can put a <strong>baffled outdoor acoustic enclosure</strong> around a Tier-1 Daikin or Mitsubishi Electric unit, which typically cuts radiated noise by another <strong>6-12 dB(A)</strong> and hides the box visually (adds ~GBP 400-900 and extra wall weight, so check bracket capacity).
+  </div>
+
+  <h3 id="noise-key">How loud is 46-47 dB? Equivalent noise key (10 dB to 50 dB)</h3>
+  <p>Decibels are <strong>logarithmic</strong>, not linear: every <strong>+3 dB</strong> doubles the acoustic energy (just noticeably louder), and every <strong>+10 dB</strong> sounds roughly <strong>twice as loud</strong> to the human ear. Importantly, aircon specs are measured right next to the unit at <strong>1 metre</strong> - noise falls quickly as you move away.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Noise Level</th>
+          <th>Everyday Equivalent Sound</th>
+          <th>Aircon Reference (at 1 m unless noted)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>10 dB(A)</strong></td>
+          <td>Threshold of human hearing; soft breathing at 1 m</td>
+          <td>Quieter than any mechanical appliance</td>
+        </tr>
+        <tr>
+          <td><strong>15 - 18 dB(A)</strong></td>
+          <td>Leaves gently rustling outdoors; silent recording studio</td>
+          <td><strong>Mitsubishi Electric MSZ-AY indoor Quiet Mode (18 dB)</strong> - effectively inaudible</td>
+        </tr>
+        <tr>
+          <td><strong>19 - 20 dB(A)</strong></td>
+          <td>Soft whisper at 1 m; quiet bedroom at night</td>
+          <td><strong>Daikin Perfera, MHI ZS, Panasonic Etherea, Toshiba indoor Quiet Mode (19-20 dB)</strong></td>
+        </tr>
+        <tr>
+          <td><strong>25 - 30 dB(A)</strong></td>
+          <td>Ticking wristwatch; quiet rural bedroom; very quiet library</td>
+          <td>A 46 dB outdoor unit heard from ~6-8 m away; indoor low-fan speed on budget splits</td>
+        </tr>
+        <tr>
+          <td><strong>35 - 38 dB(A)</strong></td>
+          <td>Quiet library; soft modern refrigerator hum in a quiet room</td>
+          <td><strong>Toshiba Daiseikai 10 / Shorai Edge outdoor in Silent Mode (36-38 dB at 1 m)</strong>; or a 46 dB unit at ~3-4 m away</td>
+        </tr>
+        <tr>
+          <td><strong>40 - 43 dB(A)</strong></td>
+          <td>Typical kitchen fridge; quiet suburban street at night</td>
+          <td><strong>Daikin / Mitsubishi Electric outdoor in Night/Silent Mode (~43 dB at 1 m)</strong>; or 46 dB unit at ~2 m away</td>
+        </tr>
+        <tr>
+          <td><strong>46 - 48 dB(A)</strong></td>
+          <td>Light rainfall; quiet office; dishwasher running in next room; London residential street background</td>
+          <td><strong>Standard Daikin / Mitsubishi Electric outdoor unit at full load right up close at 1 m (46-47 dB)</strong></td>
+        </tr>
+        <tr>
+          <td><strong>50 - 55 dB(A)</strong></td>
+          <td>Moderate rainfall; normal quiet conversation at 1 m</td>
+          <td>Older/loud fridge; <strong>Bosch 3000i / Midea-OEM outdoor unit at max load at 1 m (~55 dB)</strong></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="small"><strong>Distance drop-off (why placement matters):</strong> In open air, sound drops by roughly <strong>6 dB every time you double the distance</strong> from the outdoor box (a nearby flat brick wall can add ~3 dB of reflection compared to open air). So a <strong>46 dB(A)</strong> condenser at 1 m drops to roughly <strong>~40 dB(A) at 2 m</strong>, <strong>~34 dB(A) at 4 m</strong>, and <strong>~28 dB(A) at 8 m</strong>. A <strong>38 dB(A)</strong> Toshiba Silent Mode unit drops to roughly <strong>~32 dB(A) at 2 m</strong> and <strong>~26 dB(A) at 4 m</strong> - well below typical London night ambient noise. Remember that <strong>structure-borne vibration</strong> through brickwork travels further than airborne noise, which is why rubber anti-vibration mounts are mandatory.</p>
+</section>
+
+<!-- ===================================================================== -->
+<section id="repairability">
+  <h2>3. How Fixable Are They? Spare Parts, Longevity &amp; Repair Costs</h2>
+  <p>Your concern about avoiding small or obscure manufacturers is spot-on. In UK residential HVAC, <strong>almost every breakdown over a 12-15 year life is an electronic or mechanical wear part</strong> (thermistor, fan motor, control PCB, or flared-joint leak). Whether that breakdown is a quick GBP 250 repair or a GBP 2,200 total replacement comes down to two things: <strong>whether UK wholesalers stock the spare part</strong> and <strong>whether an independent F-Gas engineer is willing to work on the brand</strong>.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="k">Tier 1 - Safest Long-Term Bet</div>
+      <div class="v">Mitsubishi Electric &amp; Daikin</div>
+      <p>Massive global corporations (decades of UK presence, zero risk of vanishing). Daikin officially guarantees parts for <strong>10+ years after model discontinuation</strong>; Mitsubishi Electric has similar long-tail support. Parts are stocked across every major UK trade wholesaler (Climate Center, Oceanair, HRP, FSW, Wolseley, Kooltech). Virtually every independent UK F-Gas engineer knows their fault codes and can repair them.</p>
+    </div>
+    <div class="card">
+      <div class="k">Tier 2 - Very Safe Industrial Brands</div>
+      <div class="v">MHI, Panasonic, Fujitsu, Toshiba</div>
+      <p>Huge industrial parents (Mitsubishi Heavy Industries, Panasonic, Fujitsu General / Paloma, Carrier-Toshiba). Genuine parts are available through UK HVAC distributors (HRP, Kooltech, FSW, Oceanair) for ~10 years. Slightly smaller UK residential market share than Daikin/Mitsubishi Electric, so specific PCBs may take 2-5 days to order rather than sitting on a local trade counter, but still very serviceable.</p>
+    </div>
+    <div class="card">
+      <div class="k">Tier 3 - OEM / Mixed</div>
+      <div class="v">Bosch Climate &amp; Midea / Gree</div>
+      <p>Bosch Climate splits are OEM-built by Midea (world's largest AC maker by volume) and backed by Bosch UK. Parts are obtainable through Bosch, so you are not stranded, but independent AC-only engineers carry fewer parts and know Daikin/Mitsubishi far better. Pure budget Midea/Gree units have cheap parts, though UK techs report more PCB/plastic wear over time.</p>
+    </div>
+    <div class="card">
+      <div class="k">Avoid - High Write-Off Risk</div>
+      <div class="v">ElectriQ, DIY &amp; Tiny Niche Brands</div>
+      <p>Online own-brands (e.g. ElectriQ from Appliances Direct) and tiny specialist brands are not stocked by UK HVAC trade wholesalers. If a proprietary inverter PCB or fan motor fails in year 4, parts are often unobtainable or take months, and most independent F-Gas engineers refuse to diagnose them. Treat them as disposable appliances, not fixed building equipment.</p>
+    </div>
+  </div>
+
+  <h3>Estimated UK breakdown repair costs (out of warranty, Tier 1/2 brands)</h3>
+  <p>Typical lifespan of a properly installed, annually serviced Mitsubishi Electric or Daikin split is <strong>12 to 15+ years</strong> (often 15-20 yrs in light UK domestic use). Typical out-of-warranty repair costs in the UK (including call-out, parts, and labour):</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Common Fault</th>
+          <th>Likelihood over 12-15 yrs</th>
+          <th>Est. UK Repair Cost</th>
+          <th>Fixability Verdict</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Diagnostic call-out</strong> (F-Gas engineer)</td>
+          <td>Any fault</td>
+          <td>GBP 90 - 150</td>
+          <td>Usually credited or bundled into repair if you proceed.</td>
+        </tr>
+        <tr>
+          <td><strong>Thermistor / temperature sensor</strong></td>
+          <td>Moderate</td>
+          <td>GBP 120 - 250</td>
+          <td><span class="badge b-green">Easy fix</span> Cheap part, stocked next-day for Daikin/Mitsubishi.</td>
+        </tr>
+        <tr>
+          <td><strong>Blocked condensate drain / mini pump failure</strong></td>
+          <td>High (if pump fitted)</td>
+          <td>GBP 120 - 300</td>
+          <td><span class="badge b-green">Easy fix</span> Gravity drain avoids pump failures entirely.</td>
+        </tr>
+        <tr>
+          <td><strong>Refrigerant leak trace, flare remake &amp; re-gas</strong></td>
+          <td>Low-Moderate (depends on install quality)</td>
+          <td>GBP 200 - 450</td>
+          <td><span class="badge b-green">Fixable</span> Usually at a flared nut; nitrogen test at install prevents this.</td>
+        </tr>
+        <tr>
+          <td><strong>Indoor blower or outdoor condenser fan motor</strong></td>
+          <td>Moderate (yrs 7-12)</td>
+          <td>GBP 180 - 500</td>
+          <td><span class="badge b-green">Worth fixing</span> Widely stocked for Tier 1 brands; straightforward swap.</td>
+        </tr>
+        <tr>
+          <td><strong>Control / outdoor inverter PCB</strong></td>
+          <td>Moderate (surges / age)</td>
+          <td>GBP 250 - 750</td>
+          <td><span class="badge b-amber">Brand-critical</span> Worth fixing on Daikin/Mitsubishi; often kills obscure brands.</td>
+        </tr>
+        <tr>
+          <td><strong>Compressor or corroded coil failure</strong></td>
+          <td>Low (yrs 12+)</td>
+          <td>GBP 600 - 1,400+</td>
+          <td><span class="badge b-red">Often replace unit</span> Near cost of new outdoor unit + F-Gas labour.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout blue">
+    <strong>Warranty catch to watch:</strong> Extended manufacturer warranties (5 to 7 years on Daikin/Mitsubishi/Panasonic) normally require TWO things: (1) installation by a manufacturer-accredited partner, and (2) an <strong>annual service</strong> by an F-Gas engineer (typically GBP 100-150/yr). Crucially, if your installer goes bust in year 3, a registered <strong>manufacturer warranty</strong> with Daikin or Mitsubishi Electric still stands - whereas an installer-only guarantee disappears with the company.
+  </div>
+</section>
+
+<!-- ===================================================================== -->
+<section id="installers">
+  <h2>4. Installer Vetting Report (Companies House &amp; Independent Reviews)</h2>
+  <p>Every installer from the initial search was checked against <strong>UK Companies House</strong> (legal entity, incorporation date, years trading as of December 2026, accounts status, registered office type) and independent review platforms (Trustpilot, Which? Trusted Traders, Checkatrade, Google).</p>
+
+  <div class="callout red">
+    <strong>Biggest vetting finding:</strong> Five polished London websites that rank well on Google or Ads (<strong>Aircova</strong>, <strong>Bespoke Heating &amp; Cooling</strong>, <strong>AC Micro-Climate</strong>, <strong>City Air Conditioning Co.</strong>, and <strong>Climatemix</strong>) turned out to be brand new (&lt;1 yr), unincorporated/sole-trader, opaque about their legal entity, or missing verifiable third-party review profiles. We expanded the search and now have <strong>five verified 14-to-45-year-old London/North London specialists</strong> at the top of the table below.
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Trading Name &amp; Site</th>
+          <th>Legal Entity &amp; Co. No.</th>
+          <th>Incorporated (Age Dec 2026)</th>
+          <th>Accounts &amp; Premises</th>
+          <th>Independent Reviews</th>
+          <th>Verdict</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>AC Solutions Group</strong><br><a href="https://www.acsolutions.co.uk" target="_blank" rel="noopener">acsolutions.co.uk</a></td>
+          <td>A C SOLUTIONS GROUP LIMITED<br><span class="small">(fka Domestic Air Conditioning Solutions Ltd)</span><br><code>01616401</code></td>
+          <td>23 Feb 1982<br><strong>44.8 years</strong></td>
+          <td>Active. Accounts up to date (28 Feb 2026). Real commercial offices at Croxley Park, Watford (WD18); covers North/Greater London &amp; Herts.</td>
+          <td>Checkatrade <strong>~10/10</strong> (dozens of reviews); <strong>Which? Trusted Trader</strong> &amp; Trading Standards approved.</td>
+          <td><span class="badge b-green">KEEP - Top Pick</span></td>
+        </tr>
+        <tr>
+          <td><strong>A C Direct</strong><br><span class="small">(distinct from Buy It Direct's aircondirect.co.uk)</span><br><a href="https://www.ac-direct.co.uk" target="_blank" rel="noopener">ac-direct.co.uk</a></td>
+          <td>A C DIRECT LIMITED<br><span class="small">(fka Davey Associates Ltd)</span><br><code>02759817</code></td>
+          <td>28 Oct 1992<br><strong>34.2 years</strong></td>
+          <td>Active. Accounts up to date (31 May 2026). Real London premises in South Woodford (E18). Fits <strong>Toshiba, Daikin, Mitsubishi Electric, Fujitsu</strong>.</td>
+          <td>Thinner public Trustpilot presence (word-of-mouth/local directories; praised for older London property retrofits). Ask for 2 recent residential refs &amp; REFCOM cert.</td>
+          <td><span class="badge b-green">KEEP - Top Pick</span></td>
+        </tr>
+        <tr>
+          <td><strong>The Air Conditioning Company</strong><br><a href="https://www.airconco.com" target="_blank" rel="noopener">airconco.com</a></td>
+          <td>AIRCONCO (UK) LIMITED<br><code>03523705</code></td>
+          <td>9 Mar 1998<br><strong>28.8 years</strong><br><span class="small">(roots to 1986)</span></td>
+          <td>Active. Accounts to 31 Dec 2024 (2025 due 31 Dec 2026). Physical 16,000 sq ft showroom in Mill Hill East (NW7).</td>
+          <td>Trustpilot <strong>~5.0/5 (~650+)</strong>; <strong>Which? Trusted Trader</strong>; Checkatrade. Summer scheduling busy.</td>
+          <td><span class="badge b-green">KEEP - Top Pick</span></td>
+        </tr>
+        <tr>
+          <td><strong>Prime Air AC</strong><br><a href="https://www.primeairac.co.uk" target="_blank" rel="noopener">primeairac.co.uk</a></td>
+          <td>PRIME AIR AC LTD<br><code>06048659</code></td>
+          <td>11 Jan 2007<br><strong>20.0 years</strong></td>
+          <td>Active. Accounts up to date (31 May 2026). Real premises at Watford Enterprise Centre; covers Central/Greater London.</td>
+          <td>Trustpilot <strong>4.5/5 (~24)</strong>; Google/trade <strong>~4.6-5.0 (~75+)</strong>. Daikin D1+ &amp; Mitsubishi partner.</td>
+          <td><span class="badge b-green">KEEP - Top Pick</span></td>
+        </tr>
+        <tr>
+          <td><strong>All Star Air Conditioning</strong><br><a href="https://www.allstar-aircon.co.uk" target="_blank" rel="noopener">allstar-aircon.co.uk</a></td>
+          <td>ALLSTAR ELECTRICAL LTD<br><span class="small">(t/a Allstar Air-Conditioning &amp; Electrical)</span><br><code>08255157</code></td>
+          <td>Oct 2012<br><strong>~14.2 years</strong></td>
+          <td>Active; regular annual accounts. Local North London premises (105 Eade Rd, N4 - ~15 mins from Camden). <strong>Daikin D1+</strong> (also fits Mitsubishi/Toshiba) + <strong>in-house Part P electrical</strong>.</td>
+          <td>Google <strong>5.0/5 (200+ reviews)</strong>. Do not confuse with unrelated 2020 West Sussex company <code>12952167</code>.</td>
+          <td><span class="badge b-green">KEEP - Top Pick</span></td>
+        </tr>
+        <tr>
+          <td><strong>BOXT</strong><br><a href="https://www.boxt.co.uk" target="_blank" rel="noopener">boxt.co.uk</a></td>
+          <td>ZUNO OPCO LIMITED<br><span class="small">(fka BOXT LIMITED)</span><br><code>08086606</code></td>
+          <td>29 May 2012<br><strong>14.6 years</strong></td>
+          <td>Active. Accounts up to date (31 Dec 2025). Leeds HQ; national F-Gas subcontractor network.</td>
+          <td>Trustpilot <strong>~70,250+</strong> (Great/Excellent across all trades). Fixed price ~GBP 2,299+, but Bosch-only.</td>
+          <td><span class="badge b-blue">BENCHMARK ONLY</span></td>
+        </tr>
+        <tr>
+          <td><strong>Airconcool</strong><br><a href="https://www.airconcool.co.uk" target="_blank" rel="noopener">airconcool.co.uk</a></td>
+          <td>AIRCONCOOL LIMITED<br><code>14962170</code></td>
+          <td>26 Jun 2023<br><strong>3.5 years</strong></td>
+          <td>Active. Accounts to 30 Jun 2025. Virtual office at 86-90 Paul Street, EC2A (previously Wembley).</td>
+          <td>Trustpilot <strong>4.5/5 (~25)</strong>; Checkatrade <strong>10/10 (~36+)</strong>. REFCOM &amp; Safe Contractor listed.</td>
+          <td><span class="badge b-amber">MAYBE - Younger</span></td>
+        </tr>
+        <tr>
+          <td><strong>AirCon Direct</strong><br><a href="https://www.aircondirect.co.uk" target="_blank" rel="noopener">aircondirect.co.uk</a></td>
+          <td>BUY IT DIRECT LTD<br><code>04171412</code></td>
+          <td>6 Mar 2001<br><strong>25.8 years</strong></td>
+          <td>Active. Huddersfield HQ. Primarily an online appliance/DIY box-shifter using 3rd-party installers.</td>
+          <td>Trustpilot <strong>4.0/5 (~3,000)</strong>. Complaints focus on courier delays &amp; returns; not a London HVAC specialist.</td>
+          <td><span class="badge b-amber">DOWNGRADE</span></td>
+        </tr>
+        <tr>
+          <td><strong>AC Micro-Climate</strong><br><a href="https://www.micro-climate.co.uk" target="_blank" rel="noopener">micro-climate.co.uk</a></td>
+          <td>No matching Ltd at Croydon address (CR0 7RB)</td>
+          <td><strong>Unverified</strong></td>
+          <td>Residential Croydon address; appears unincorporated / sole trader. Strong SEO guides.</td>
+          <td>No prominent Trustpilot, Google Business, or Checkatrade profile found under domain.</td>
+          <td><span class="badge b-amber">CAUTION</span></td>
+        </tr>
+        <tr>
+          <td><strong>Climatemix</strong><br><a href="https://www.climatemix.co.uk" target="_blank" rel="noopener">climatemix.co.uk</a></td>
+          <td>Sole trader (Robert Lyons, North London)</td>
+          <td><strong>Unverified</strong></td>
+          <td>One-person independent business; not on Companies House.</td>
+          <td>Own-site testimonials only; no Trustpilot or Checkatrade profile.</td>
+          <td><span class="badge b-amber">CAUTION</span></td>
+        </tr>
+        <tr>
+          <td><strong>City Air Conditioning Co.</strong><br><a href="https://www.cityairconco.co.uk" target="_blank" rel="noopener">cityairconco.co.uk</a></td>
+          <td>Not disclosed on site</td>
+          <td><strong>Unverified</strong></td>
+          <td>Separate <code>CITY AIR CONDITIONING LTD</code> (10723695, Kent, 2017) is not confirmed to operate this site.</td>
+          <td>No dedicated Trustpilot or Checkatrade profile; easy to confuse with Airconco.</td>
+          <td><span class="badge b-red">DROP</span></td>
+        </tr>
+        <tr>
+          <td><strong>Aircova</strong><br><a href="https://www.aircova.co.uk" target="_blank" rel="noopener">aircova.co.uk</a></td>
+          <td>Unverified (<code>17647176</code> on 3rd-party scraper only)</td>
+          <td><strong>~2026 / Unverified</strong></td>
+          <td>Serviced/virtual office at Crown House, Park Royal (NW10). Number does not resolve cleanly on CH search.</td>
+          <td>No prominent Trustpilot, Google, or Checkatrade review footprint.</td>
+          <td><span class="badge b-red">DROP</span></td>
+        </tr>
+        <tr>
+          <td><strong>Bespoke Heating &amp; Cooling</strong><br><a href="https://bespokeheatingandcooling.co.uk" target="_blank" rel="noopener">bespokeheatingandcooling.co.uk</a></td>
+          <td>BESPOKE HEATING AND COOLING LTD<br><code>17011880</code></td>
+          <td>4 Feb 2026<br><strong>~11 months</strong></td>
+          <td>Active, but <strong>no accounts filed yet</strong>. Residential W10 address. Founding director resigned 21 Oct 2026 (new director appointed same day). Publishes F-Gas (<code>FGAS3034598</code>) &amp; Gas Safe (<code>988418</code>); fits Daikin/Mitsubishi.</td>
+          <td>Minimal / no established Trustpilot or Checkatrade footprint yet (running Google Ads).</td>
+          <td><span class="badge b-red">CAUTION - &lt;1 yr old</span></td>
+        </tr>
+        <tr>
+          <td><strong>Cool You UK</strong><br><span class="small">Plan B: water-cooled only</span><br><a href="https://www.coolyoudirect.co.uk" target="_blank" rel="noopener">coolyoudirect.co.uk</a></td>
+          <td>COOL YOU LIMITED<br><code>08128635</code></td>
+          <td>3 Jul 2012<br><strong>14.5 years</strong></td>
+          <td>Active. London internal water-cooled specialist (no external box; GBP 5,000+).</td>
+          <td>Trustpilot <strong>~5.0/5 (hundreds)</strong>. Strongest Plan B if external wall brackets are refused.</td>
+          <td><span class="badge b-blue">PLAN B ONLY</span></td>
+        </tr>
+        <tr>
+          <td><strong>Urban Cooling</strong><br><span class="small">Plan B: water-cooled only</span><br><a href="https://www.urbancooling.com" target="_blank" rel="noopener">urbancooling.com</a></td>
+          <td>URBAN COOLING LIMITED<br><code>08655643</code></td>
+          <td>19 Aug 2013<br><strong>13.4 years</strong></td>
+          <td>Active. London internal water-cooled specialist.</td>
+          <td>Trustpilot <strong>~3.9-4.0/5</strong>. Legit, but lower rated than Cool You UK.</td>
+          <td><span class="badge b-blue">PLAN B (2nd)</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p class="small"><strong>Watch out for similar names:</strong> <code>airconco.com</code> (AIRCONCO (UK) LIMITED, NW7, 1998), <code>airconcoltd.com</code> (AIRCONCO LIMITED, Greater Manchester, 04645677), <code>aircon-company.com</code> (Aircon Company London Ltd, NW9), and <code>cityairconco.co.uk</code> are four separate businesses; likewise <code>ac-direct.co.uk</code> (A C DIRECT LIMITED, South Woodford, 1992) is separate from Buy It Direct's retail site <code>aircondirect.co.uk</code>; and <code>allstar-aircon.co.uk</code> (ALLSTAR ELECTRICAL LTD, N4, <code>08255157</code>) is separate from <code>Allstar Air-Conditioning Ltd</code> (<code>12952167</code>, West Sussex, 2020). <strong>Other established SE England fitters checked:</strong> <em>Sub-Cool FM Ltd</em> (<code>09877349</code>, inc. 18 Nov 2015, 11.1 yrs, Checkatrade ~9.96/10, Crawley RH10 covering Greater London), <em>A.C. Wilgar Ltd</em> (<code>03190804</code>, inc. 25 Apr 1996, 30.7 yrs, Which? &amp; Trustpilot 5.0/5, but core coverage is SE London/Kent rather than North London), and <em>Kendall Mechanical Services / KMS</em> (<code>13650318</code>, inc. 29 Sep 2021, 5.2 yrs, Hoddesdon EN11).</p>
+</section>
+
+<!-- ===================================================================== -->
+<section id="gov-rules">
+  <h2>5. Council / Government Rules, Noise Law &amp; How Freeholders or Neighbours Can Block You</h2>
+  <p>Installing an external wall-mounted condenser on a first-floor London flat sits at the intersection of <strong>five separate UK legal/regulatory layers</strong>. Understanding who actually has power to block you - and what they cannot legally refuse or enforce - saves thousands of pounds and prevents a forced removal later.</p>
+
+  <h3>5A. UK Government &amp; Camden Council rules</h3>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Rule / Law</th>
+          <th>What it requires for a flat in England / Camden</th>
+          <th>Typical Cost / Impact</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Planning Permission (GPDO Class G &amp; May 2025 update)</strong></td>
+          <td>England's 29 May 2025 update relaxed Permitted Development for <em>houses</em> (up to 1.5 m3, 1 m boundary rule removed, reversible heating+cooling allowed). However, <strong>individual flats and maisonettes still generally require a Full Planning Application</strong> for an external condenser. (Class G only grants a very narrow right for a whole block of flats: max 1 unit for the entire block, max 0.6 m3, heating+cooling only, MCS 020a compliant.) <strong>Good news from local search:</strong> this building is <strong>not Listed</strong> and <strong>not in a Conservation Area</strong> (and its only Article 4 Direction is for basements/lightwells), which avoids heritage refusal hurdles if sited discreetly off street-facing facades.</td>
+          <td><strong>GBP 575</strong> England planning application fee (or GBP 287.50 for a Lawful Development Certificate). Typically 8-week council decision.</td>
+        </tr>
+        <tr>
+          <td><strong>Camden Local Plan Cooling &amp; Amenity Policies (A1, A4, CC2)</strong></td>
+          <td>Camden is stricter than average on active cooling: <strong>Policy A1</strong> (Protecting Amenity) and <strong>Policy D1</strong> reject prominent street-facing condensers (rear/side elevations are much stronger); <strong>Policy A4</strong> governs noise and vibration; and <strong>Policy CC2</strong> (Climate Change Adaptation) generally discourages air conditioning unless you show passive cooling measures (shading, ventilation, glazing) cannot prevent overheating.</td>
+          <td>Include a short cooling-hierarchy / overheating note and discreet rear/side siting drawings with any Camden planning application.</td>
+        </tr>
+        <tr>
+          <td><strong>Planning Noise Standard (BS 4142 &amp; MCS 020a)</strong></td>
+          <td>Camden Environmental Health assesses external plant noise under <strong>BS 4142:2014+A1:2019</strong> rather than just national MCS 020a. Standard Camden threshold: the condenser's <strong>rating level must sit 5 to 10 dB below existing background noise (LA90)</strong> measured 1 m outside the nearest neighbouring window during the quietest hours it runs. If a unit hums/drones tonally, BS 4142 adds a +3 to +6 dB character penalty against you.</td>
+          <td>Acoustic consultant BS 4142 survey/report (if council requests it): <strong>~GBP 600 - 1,200</strong>. Picking a unit with low dB + Night Mode avoids failing this test.</td>
+        </tr>
+        <tr>
+          <td><strong>Statutory Noise Nuisance (Environmental Protection Act 1990)</strong></td>
+          <td>Applies <strong>even if you have planning permission</strong> (and even if planning wasn't needed). If Camden Environmental Health judges the condenser noise/vibration causes a statutory nuisance to a neighbour (e.g. humming through the wall at 2 a.m.), the council can serve an <strong>Abatement Notice</strong> forcing you to turn it off, relocate it, or fit acoustic attenuation.</td>
+          <td>Zero cost if quiet &amp; vibration-isolated; expensive retrofits or forced removal if it genuinely disturbs sleep.</td>
+        </tr>
+        <tr>
+          <td><strong>F-Gas Regulations &amp; Building Regs (Part P / Part L)</strong></td>
+          <td>Legally mandatory in the UK: only an <strong>F-Gas / REFCOM certified engineer</strong> may install or commission split AC systems containing fluorinated refrigerants (R32/R410A). Electrical spur/circuit changes must comply with <strong>Part P</strong> (BS 7671). Always specify a <strong>reversible heating + cooling</strong> unit (cooling-only fails planning/PD rules and loses VAT relief).</td>
+          <td>Included in legitimate F-Gas installer quote (confirm Part P electrical work is included).</td>
+        </tr>
+        <tr>
+          <td><strong>HMRC 0% VAT Relief (Notice 708/6)</strong></td>
+          <td>Permanently fixed reversible air-to-air heat pumps (heating + cooling) installed in residential homes qualify for <strong>0% VAT until 31 March 2027</strong>, ONLY when supplied and installed by the same business under one contract. Reverts to <strong>5% VAT on 1 April 2027</strong> (tax point follows completion/invoicing, not quote date). Supply-only is 20% VAT.</td>
+          <td>Saves 5% vs waiting past 31 Mar 2027 (and 20% vs buying kit-only).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3 id="camden-precedents">5B. Real Camden Council Planning Precedents (Live Portal Audit 2023-2026)</h3>
+  <p>We audited live 2023-2026 final decisions on Camden's planning portal (<code>planningrecords.camden.gov.uk</code> &amp; <code>camdocs.camden.gov.uk</code>) plus Planning Inspectorate appeals (<code>APP/X5210</code>). Headline numbers across all decided applications (2023-2026): <strong>"air conditioning": 87.9% Granted</strong> (123 of 140), <strong>"condenser": 96.6% Granted</strong> (197 of 204), <strong>"air source heat pump": 97.3% Granted</strong> (256 of 263). The grant rate is high <em>only</em> because winning applicants submit a very specific 4-piece evidence pack - shortcuts routinely get refused or hit with enforcement notices.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Camden Ref / Date</th>
+          <th>Property &amp; CA Status</th>
+          <th>Proposal</th>
+          <th>Decision</th>
+          <th>Key Officer Conditions or Refusal Reasons</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>2026/0649/P</code><br><span class="small">Aug 2026</span></td>
+          <td>Top-floor flat, NW3<br><span class="small">CA: Yes, not listed</span></td>
+          <td>Single AC unit with acoustic enclosure</td>
+          <td><span class="badge b-green">Granted</span></td>
+          <td>Backed by Noise Impact Assessment + Part O Overheating Report. Cond. 4 (CC2): GWP &lt;= 675 + passive measures (LEDs, blinds, solar film, pipe insulation). Cond. 5-7 (A1/A4): BS 4142 &gt;= 10 dB below LA90 (15 dB tonal) + anti-vibration mounts + permanent acoustic box.</td>
+        </tr>
+        <tr>
+          <td><code>2025/2960/P</code><br><span class="small">Apr 2026</span></td>
+          <td>2nd-floor flat, NW1<br><span class="small">CA: Yes, not listed</span></td>
+          <td>1x multi-split AC/ASHP behind balcony parapet</td>
+          <td><span class="badge b-green">Granted</span></td>
+          <td>CIBSE TM59 Overheating Study proved habitable rooms failed despite passive measures. Cond. 4 (CC1/CC2): cooling restricted only to rooms that failed TM59, SEER &gt; 5, SCOP &gt; 3.5, low-GWP R32. Cond. 5-6: BS 4142 -10/-15 dB + anti-vibration mounts.</td>
+        </tr>
+        <tr>
+          <td><code>2025/1868/P</code><br><span class="small">Apr 2026</span></td>
+          <td>House (C3), NW3<br><span class="small">CA: No, not listed</span></td>
+          <td>2x rear/side 1st-floor AC units in timber acoustic enclosures (retrospective)</td>
+          <td><span class="badge b-green">Granted</span></td>
+          <td>Purpose-built timber enclosures avoided visual harm (Policy D1). Dynamic overheating study proved 4 bedrooms overheated; Cond. 4-5 restricted cooling to those rooms, required SEER &gt;= 5.1 &amp; GWP &lt; 675. KP Acoustics NIA satisfied A1/A4.</td>
+        </tr>
+        <tr>
+          <td><code>2025/5035/P</code><br><span class="small">Aug 2026</span></td>
+          <td>1st-floor residential courtyard, WC2H<br><span class="small">CA: Yes</span></td>
+          <td>3x condensers in acoustic enclosure inside 1st-floor courtyard</td>
+          <td><span class="badge b-green">Granted</span></td>
+          <td>Dynamic simulation + KP Acoustics compliance report. Conditions: post-install noise survey proving -10/-15 dB below LA90, anti-vibration mounts, and <strong>automatic time-clock curfew (08:00-00:00)</strong>.</td>
+        </tr>
+        <tr>
+          <td><code>2024/2749/P</code><br><span class="small">Dec 2024</span></td>
+          <td>1st/2nd-fl flat, NW1<br><span class="small">CA: Yes, not listed</span></td>
+          <td>Rear ASHP in timber acoustic enclosure</td>
+          <td><span class="badge b-green">Granted (heat only)</span></td>
+          <td><strong>Crucial catch:</strong> Because no TM59 overheating study was filed, Cond. 4 (CC1/CC2) required <strong>active cooling to be disabled at factory setting</strong>. Calling a unit an ASHP does NOT bypass CC2 if you want cooling.</td>
+        </tr>
+        <tr>
+          <td><code>2024/5232/P</code><br><span class="small">Jun 2025</span></td>
+          <td>Residential (C3), NW1<br><span class="small">CA: No, not listed</span></td>
+          <td>2x AC units on rear single-storey extension roof</td>
+          <td><span class="badge b-red">Refused</span></td>
+          <td><strong>Even outside a Conservation Area:</strong> Refused on Policy D1 (unscreened units = visual clutter on rear roof) AND Policy A1 (insufficient noise mitigation for neighbours).</td>
+        </tr>
+        <tr>
+          <td><code>2026/3140/P</code><br><span class="small">Dec 2026</span></td>
+          <td>Residential (C3), NW1<br><span class="small">CA: No, not listed</span></td>
+          <td>Roof AC condenser with enclosure, overheating &amp; noise reports</td>
+          <td><span class="badge b-red">Refused</span></td>
+          <td>Refused on Policies D1/D2 (incongruous visual impact on terrace) AND CC1/CC2 (generic overheating statement failed to prove passive cooling hierarchy was exhausted).</td>
+        </tr>
+        <tr>
+          <td><code>2022/2248/P</code><br><span class="small">Mar 2023</span></td>
+          <td>Residential, N6<br><span class="small">CA: Yes</span></td>
+          <td>Side-courtyard AC unit in acoustic cabinet</td>
+          <td><span class="badge b-red">Refused</span></td>
+          <td><strong>Refused on CC1/CC2 alone:</strong> Even with an acoustic report AND a TM59 report, Camden refused because the overheating justification was too weak.</td>
+        </tr>
+        <tr>
+          <td><code>APP/X5210/C/23/3323537</code><br><span class="small">Appeal</span></td>
+          <td>29 Prowse Place, NW1<br><span class="small">Enforcement Notice</span></td>
+          <td>Unauthorised AC condensers on roof &amp; side outrigger wall</td>
+          <td><span class="badge b-red">Dismissed</span></td>
+          <td>Camden actively served a Planning Enforcement Notice forcing removal; Planning Inspectorate dismissed appeal under Policies CC1 &amp; CC2. (Similar appeal <code>APP/X5210/D/23/3322161</code> at 5 Pilgrim's Lane NW3 was also dismissed even with an acoustic enclosure.)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout blue">
+    <strong>The 4-piece formula that actually wins Camden approval:</strong> (1) <strong>CIBSE TM59 / Part O dynamic thermal modelling</strong> proving the target room(s) still overheat after passive steps (blinds, solar film, openable windows, LEDs, insulated hot-water pipes); (2) <strong>BS 4142:2014+A1:2019 acoustic report</strong> proving <strong>&gt;= 10 dB below background LA90 (15 dB if tonal)</strong> at 1 m outside the nearest neighbour window (especially critical in an enclosed brick void directly below upstairs bedroom windows); (3) <strong>proprietary anti-vibration mounts + colour-matched/timber baffled acoustic enclosure</strong> (avoids Policy D1 visual refusal even outside a CA, and adds -6 to -12 dB noise reduction); and (4) <strong>high-efficiency R32 hardware</strong> hitting Camden's standard conditions: <strong>SEER &gt;= 5.1, SCOP &gt; 3.5, GWP &lt;= 675</strong> (R32 has GWP = 675; Mitsubishi AY35, Daikin Perfera FTXM35, and Toshiba Daiseikai 10 / Shorai Edge all easily pass).
+  </div>
+
+  <h3>True All-In Cost Reality Check: External Split vs Plan B (Water-Cooled)</h3>
+  <p>Because Camden requires specialist pre-application reports and an acoustic enclosure on top of the unit and installer labour, more than half the real cost of a 100% compliant external split in Camden is regulatory compliance rather than hardware:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Cost Component</th>
+          <th>Route A: Compliant External Single-Split (Camden)</th>
+          <th>Route B: Internal Water-Cooled (e.g. Cool You UK)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Hardware + installation (3.5 kW, 1 room)</strong></td>
+          <td>GBP 1,800 - 2,500 (+ GBP 250-600 if scaffold needed)</td>
+          <td>GBP 5,000 - 7,000 (internal unit + cupboard condenser + plumbing)</td>
+        </tr>
+        <tr>
+          <td><strong>Baffled outdoor acoustic enclosure</strong></td>
+          <td>GBP 400 - 900 (strongly advisable in a brick void)</td>
+          <td>GBP 0 (no external box)</td>
+        </tr>
+        <tr>
+          <td><strong>Camden Full Planning Application fee</strong></td>
+          <td>GBP 575</td>
+          <td>GBP 0 (no external alteration -> no planning needed)</td>
+        </tr>
+        <tr>
+          <td><strong>BS 4142 Acoustic Report + TM59 Overheating Study + Drawings</strong></td>
+          <td>GBP 1,700 - 3,300+ (acoustic ~GBP 800-1,500, TM59 ~GBP 600-1,200, drawings ~GBP 300-600)</td>
+          <td>GBP 0</td>
+        </tr>
+        <tr>
+          <td><strong>Freeholder / Managing Agent consent (Clause 22)</strong></td>
+          <td>GBP 500 - 2,000+ (external Retained Premises + Licence to Alter)</td>
+          <td>Lower / simpler (internal consent under Clause 10 &amp; Reg 14 only; no external wall brackets)</td>
+        </tr>
+        <tr>
+          <td><strong>Estimated All-In Total</strong></td>
+          <td><strong>~GBP 5,000 - 9,000+</strong> (plus 10-16 weeks for reports &amp; 8-week planning)</td>
+          <td><strong>~GBP 5,500 - 7,500</strong> (much faster, no council refusal risk)</td>
+        </tr>
+        <tr>
+          <td><strong>Key Trade-Offs</strong></td>
+          <td>Cheapest running cost (A+++ heating + cooling, zero water use), Tier-1 Daikin/Mitsubishi/Toshiba spares, no cupboard space lost, 12-15+ yr life.</td>
+          <td>Uses mains cold water while running, cooling-only (no 0% VAT, higher bills), needs internal cupboard space + water/drain, proprietary single-vendor parts (Cool You UK, 14.5 yrs, 5.0/5).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>5C. Your actual lease position: Freeholder powers, traps &amp; how to respond</h3>
+  <p>Based on a clause-by-clause review of the 2000 lease, the lease is <strong>workable (not an absolute ban)</strong>, but has two major traps you must navigate carefully:</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Lease Provision</th>
+          <th>What it says for this flat</th>
+          <th>Practical impact / what to do</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Second &amp; Third Schedules</strong><br><span class="small">Demise vs Retained Premises</span></td>
+          <td>External &amp; load-bearing brick walls are expressly the <strong>Landlord's Retained Premises</strong>. Your demise stops at internal plaster, floor screed, and windows (excluding external window frame surfaces).</td>
+          <td><span class="badge b-amber">Consent needed</span> You cannot legally drill through or bolt brackets onto the outside brick without Landlord permission.</td>
+        </tr>
+        <tr>
+          <td><strong>Fourth Schedule, Clause 10</strong><br><span class="small">Alterations &amp; cutting main walls</span></td>
+          <td><strong>Qualified covenant:</strong> no structural alterations/additions or cutting main walls except with drawings approved by the Landlord, <strong>"such approval not to be unreasonably withheld or delayed"</strong>, plus <strong>Clause 10(2)</strong> requiring requisite planning permission &amp; building regs.</td>
+          <td><span class="badge b-green">Favourable</span> Not an absolute prohibition. Note: bolting a box onto the *outside face* of Retained Premises still gives the Landlord negotiation leverage, and skipping Camden planning breaches the lease (also Clause 19).</td>
+        </tr>
+        <tr>
+          <td><strong>Fourth Schedule, Clause 22</strong><br><span class="small">Landlord's legal &amp; surveyor fees</span></td>
+          <td>Tenant must pay all Landlord costs (including solicitors &amp; surveyors) incurred in <strong>"granting or refusing any consent"</strong>.</td>
+          <td><span class="badge b-red">Major fee trap</span> Sound out the managing agent <em>informally</em> first (attitude + fee cap) BEFORE they instruct solicitors or surveyors!</td>
+        </tr>
+        <tr>
+          <td><strong>Sixth Schedule, Regs 1, 2, 6, 13, 14</strong><br><span class="small">Tenant regulations</span></td>
+          <td>No nuisance/annoyance (Reg 1) or undue noise (Reg 2); no objects placed outside the Premises (Reg 6); must put insulators under disturbing apparatus (Reg 13); <strong>"Not to alter any sanitary water gas electrical or heating apparatus"</strong> (Reg 14).</td>
+          <td><span class="badge b-amber">Get written waiver</span> Ask for written consent to explicitly cover <strong>Clause 10 + Reg 6 + Reg 14</strong> (covers AC + electrical spur, and useful for the bathroom fan too). Use Reg 13 to highlight rubber anti-vibration mounts.</td>
+        </tr>
+        <tr>
+          <td><strong>Clause 5 &amp; Clause 3(v)</strong><br><span class="small">Neighbour enforcement</span></td>
+          <td><strong>Direct mutual enforceability:</strong> any other flat owner can enforce lease covenants/regulations directly against you (or force the Landlord to enforce at their indemnity). Also, the freeholder owns <strong>2 of the 5 flats</strong>.</td>
+          <td><span class="badge b-amber">High neighbour leverage</span> Proper written consent, ultra-quiet Night Mode, and vibration isolation are non-negotiable.</td>
+        </tr>
+        <tr>
+          <td><strong>Fourth Schedule, Clause 18</strong><br><span class="small">Building insurance</span></td>
+          <td>Must not do anything to increase or void the building insurance policy.</td>
+          <td>Confirm via managing agent during consent that insurers have no objection to an F-Gas / Part P installed split unit.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="callout amber">
+    <strong>Two extra building watchouts from your documents:</strong> (1) The 2024 management pack noted <strong>Section 20 external repair and redecoration works</strong> were anticipated within 2 years - check timing with the managing agent before bolting brackets to the exterior brick. (2) Camden refused uPVC window replacements on an upper flat here in 2018, proving they care about the converted pub's street facades despite it not being Listed or in a Conservation Area - so target a <strong>non-street-facing rear/side wall</strong> (away from both corner street elevations).
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="k">How to Respond to the Freeholder / Managing Agent</div>
+      <div class="v">Informal Check First, Then a Clean Pack</div>
+      <ul>
+        <li><strong>Step A (avoid Clause 22 fees):</strong> Send a short informal email to the managing agent asking whether the freeholder is open in principle to a discreet rear-wall air-to-air heat pump condenser under Clause 10, what their standard consent fee is, and when external redecoration is planned.</li>
+        <li><strong>Step B (if open in principle):</strong> Supply a tidy proposal pack: rear-wall photo mockup, quiet outdoor dB(A) + Night Mode datasheet, chemical resin anchors + rubber anti-vibration mounts (citing Sixth Schedule Reg 13), colour-matched trunking, piped condensate drainage, F-Gas / Part P certs, and a written undertaking to maintain and reinstate brickwork if ever removed.</li>
+        <li><strong>Fee safeguard:</strong> Under Schedule 11 of the Commonhold and Leasehold Reform Act 2002, landlord administration charges must be <em>reasonable</em> (challengable at the First-tier Tribunal if inflated).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <div class="k">How to Respond to Other Tenants / Neighbours</div>
+      <div class="v">Engineer Out Every Legitimate Grievance</div>
+      <ul>
+        <li><strong>What they can actually do:</strong> (1) Object during Camden's 21-day planning consultation on <em>material</em> grounds (noise, visual harm, dripping), (2) enforce nuisance/alterations clauses directly under <strong>Clause 5</strong> or via the freeholder, or (3) call Camden Environmental Health under the Environmental Protection Act 1990 for statutory noise nuisance.</li>
+        <li><strong>How to neutralise objections:</strong> Pick a quiet outdoor unit (e.g. Toshiba Silent Mode ~36-38 dB(A) or Daikin/Mitsubishi ~43 dB(A) Night Mode) on an automatic night timer; use heavy-duty rubber anti-vibration mounts; maximise distance from neighbour windows (~6 dB drop per doubling of distance); pipe all condensate/defrost water cleanly to a drain; and give immediate neighbours a friendly heads-up with the plain-English noise key.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>5D. Technical checklist for a ~1900 uninsulated solid brick first-floor wall</h3>
+  <ul>
+    <li><strong>Brackets &amp; anchors (solid brick advantage):</strong> Confirmed ~1900 solid brick (~35 cm thick) is stronger for heavy-duty cantilever steel brackets fixed with <strong>chemical resin anchors</strong> than cavity brickwork (condensers weigh ~25-35 kg).</li>
+    <li><strong>Anti-vibration mounts (essential):</strong> Heavy-duty rubber anti-vibration feet/pads between condenser and bracket to prevent low-frequency hum transmitting through solid brickwork into your flat or neighbours' flats.</li>
+    <li><strong>First-floor access:</strong> Confirm whether clear ground space below the chosen rear/side wall allows safe ladder work or requires a mobile scaffold tower / cherry picker (which can add <strong>GBP 250-600+</strong>).</li>
+    <li><strong>Pipe run &amp; drainage:</strong> Back-to-back layout (indoor unit on the inside of the same external wall) stays within the standard 3-5 m pipe allowance; extra pipe is ~GBP 80-120/m. Confirm gravity condensate drainage (avoids a GBP 150-300 mini pump) and where outdoor defrost water drips in winter heating mode.</li>
+    <li><strong>Electrical &amp; commissioning:</strong> Check spare capacity on the consumer unit (a replacement consumer unit was registered at the building in Sept 2022) and confirm whether the quote includes electrical supply + external rotary isolator + Part P, plus <strong>OFN nitrogen pressure test</strong>, deep vacuum evacuation, and an <strong>F-Gas certificate</strong>.</li>
+  </ul>
+</section>
+
+<!-- ===================================================================== -->
+<section id="next-steps">
+  <h2>6. Action Plan (What I Can Do vs What You Do) &amp; Quote Questions</h2>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Step</th>
+          <th>Action</th>
+          <th>Owner</th>
+          <th>Why this order</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1</strong></td>
+          <td><strong>Vetted 5-company London shortlist ready:</strong> AC Solutions Group (44.8y), A C Direct (34.2y, Toshiba/Daikin/Mitsubishi), Airconco (28.8y), Prime Air AC (20.0y), and All Star N4 (~14.2y, in-house electrical).</td>
+          <td><span class="badge b-green">Done</span></td>
+          <td>All 5 have 14-45 years of verified Companies House history, real premises, and cover North London / Camden.</td>
+        </tr>
+        <tr>
+          <td><strong>2</strong></td>
+          <td><strong>Camden planning precedents audited (2023-2026 live portal):</strong> ~88-97% grant rate for full 4-piece packs (TM59 + BS 4142 -10/-15 dB + acoustic box + R32 SEER &gt;= 5.1); shortcuts get refused or enforced (e.g. 29 Prowse Place NW1). True compliant external split total: ~GBP 5,000-9,000+ vs Plan B internal water-cooled ~GBP 5,500-7,500.</td>
+          <td><span class="badge b-green">Done</span></td>
+          <td>See Section 5B above before spending on reports or quotes; consider whether external split or internal water-cooled fits better.</td>
+        </tr>
+        <tr>
+          <td><strong>3</strong></td>
+          <td><strong>Draft informal email to managing agent</strong> sounding out freeholder attitude under Clause 10, typical consent fee, and timing of anticipated Section 20 external works - <em>before</em> triggering Clause 22 legal/surveyor costs.</td>
+          <td><span class="badge b-blue">Agent drafts -> You send</span></td>
+          <td>Zero-cost gatekeeper check: if the freeholder is hostile or external scaffolding is imminent, find out before paying for surveys/planning.</td>
+        </tr>
+        <tr>
+          <td><strong>4</strong></td>
+          <td><strong>Final site checks (dimensions &amp; floorplan sizing done!):</strong> Do the 5-second knock test on the white exterior wall below 240 cm (solid render vs hollow), measure the exterior void width across to the opposite wall (target &gt;= 1.0-1.5 m), check curtain pole clearance if considering Option A, and snap a fuse board photo.</td>
+          <td><span class="badge b-amber">You do (5 mins)</span></td>
+          <td>Confirms whether outdoor unit mounts low on brick behind render (or flat-roof pads) and whether a dual-split void pipe run to Bedroom 2 is clear.</td>
+        </tr>
+        <tr>
+          <td><strong>5</strong></td>
+          <td><strong>Request 3-4 surveys/quotes</strong> from the vetted shortlist using the checklist below (explicitly checking outdoor dB, solid-brick resin anchors, anti-vibration mounts, electricals, and VAT).</td>
+          <td><span class="badge b-blue">Agent drafts -> You send</span></td>
+          <td>Gives exact drawings &amp; model specs needed for both Camden planning and formal Landlord consent.</td>
+        </tr>
+        <tr>
+          <td><strong>6</strong></td>
+          <td><strong>Camden planning -> formal Landlord consent (Clause 10 + Reg 6 + Reg 14 + Clause 18) -> install.</strong><br><span class="small"><em>Timing note:</em> Camden planning takes ~8 weeks, so hitting the 31 Mar 2027 0% VAT deadline is tight - but 5% VAT after 1 Apr 2027 only adds ~GBP 100-125 on a GBP 2,200 job, so never cut permission corners to beat the date.</span></td>
+          <td><span class="badge b-amber">You + Installer / Consultant</span></td>
+          <td>Keeps you 100% compliant with both Camden Council and the lease (avoids enforcement or resale issues).</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Questions to send to each installer</h3>
+  <ol>
+    <li>What is your exact legal company name, Companies House number, <strong>REFCOM / F-Gas registration number</strong>, and manufacturer accreditation tier (Daikin D1 / Mitsubishi Electric Partner)?</li>
+    <li>Is the quote all-inclusive at <strong>0% VAT</strong> (reversible air-to-air heat pump, supply and install completed before 31 March 2027)?</li>
+    <li>Does the quote include <strong>first-floor external brick wall mounting</strong> with heavy-duty brackets, chemical resin anchors, <strong>rubber anti-vibration mounts</strong>, and all working-at-height access (ladder or scaffold tower)?</li>
+    <li>What exact indoor and outdoor <strong>model numbers</strong> are quoted (e.g. Mitsubishi Electric MSZ-AY or Daikin Perfera), what are the outdoor dB(A) ratings (including Night/Silent mode), and is capacity sized for a <strong>3.2 m ceiling</strong>?</li>
+    <li>How many metres of pipework, trunking (colour options?), and condensate drainage are included? Is a condensate pump needed, and where does outdoor heating defrost water drain?</li>
+    <li>Is the <strong>electrical supply</strong> (fused spur / dedicated circuit + external rotary isolator + Part P sign-off) included, or do I need a separate electrician?</li>
+    <li>Does commissioning include <strong>OFN nitrogen pressure test</strong>, vacuum evacuation, and an F-Gas certificate?</li>
+    <li>What is the <strong>manufacturer warranty length</strong> (parts &amp; labour), and what annual servicing cost is required to keep it valid?</li>
+  </ol>
+</section>
+
+<footer>
+  Single-split air conditioning research report (updated 2026-12-30). Static standalone HTML; zero tracking, zero external dependencies.
+</footer>
+
+</div>
+</body>
+</html>
