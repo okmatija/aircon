@@ -324,105 +324,168 @@
 
   <div class="diagram-grid">
     <figure class="fig-card">
-      <svg viewBox="0 0 640 500" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Flat floorplan schematic showing Bedroom 1, Hallway, Bedroom 2, open-door airflow path, indoor placement options A and B, and outdoor void condenser plus dual-split pipe route">
-        <rect x="0" y="0" width="640" height="500" fill="#ffffff"/>
-        <text x="16" y="24" font-family="system-ui,sans-serif" font-size="14" font-weight="700" fill="#1b1d1b">Flat Schematic: Placement Options, Open-Door Airflow &amp; Dual-Split Route</text>
+      <svg viewBox="0 0 945 930" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Accurate flat floorplan schematic traced to scale showing Reception-Kitchen, Bathroom, Hallway, Common Staircase and Landing, horizontal Inner Void boundary from the entrance-wall kink, Bedroom 1, Bedroom 2, open-door airflow, and dual-split pipe routes">
+        <rect x="0" y="0" width="945" height="930" fill="#ffffff"/>
+        <text x="20" y="28" font-family="system-ui,sans-serif" font-size="18" font-weight="700" fill="#1b1d1b">Accurate Flat Schematic: Common Staircase, Void Boundary, Airflow &amp; Pipe Routes</text>
 
-        <!-- Reception-Kitchen (top-left chamfered) -->
-        <polygon points="80,44 295,44 295,248 166,306 28,108 55,62" fill="#f7f4e4" stroke="#222" stroke-width="4"/>
-        <text x="172" y="132" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#1b1d1b">Reception-Kitchen</text>
-        <text x="172" y="148" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#555">7.90 x 5.14 m</text>
-        <rect x="196" y="205" width="94" height="22" rx="4" fill="#fbeae8" stroke="#a63228" stroke-width="1"/>
-        <text x="243" y="220" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="700" fill="#a63228">Door CLOSED</text>
+        <!-- ================= ROOMS (1:1 coordinates from floorplan, y+20) ================= -->
+
+        <!-- Reception-Kitchen (left) -->
+        <polygon points="108,42 432,42 432,486 456,532 238,628 38,127" fill="#f7f4e4" stroke="#222" stroke-width="5"/>
+        <!-- Kitchen nib wall -->
+        <line x1="358" y1="334" x2="432" y2="334" stroke="#222" stroke-width="5"/>
+        <!-- Reception-Kitchen windows -->
+        <line x1="48" y1="115" x2="98" y2="54" stroke="#245c94" stroke-width="6"/>
+        <line x1="205" y1="42" x2="305" y2="42" stroke="#245c94" stroke-width="6"/>
+        <line x1="66" y1="196" x2="104" y2="292" stroke="#245c94" stroke-width="6"/>
+        <line x1="184" y1="494" x2="215" y2="570" stroke="#245c94" stroke-width="6"/>
+        <text x="242" y="180" text-anchor="middle" font-family="system-ui,sans-serif" font-size="18" font-weight="700" fill="#1b1d1b">Reception-Kitchen</text>
+        <text x="242" y="205" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" fill="#555">7.90 x 5.14 m</text>
+        <!-- Reception-Kitchen Door CLOSED -->
+        <rect x="292" y="238" width="126" height="28" rx="5" fill="#fbeae8" stroke="#a63228" stroke-width="1.5"/>
+        <text x="355" y="257" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#a63228">Door CLOSED</text>
 
         <!-- Bathroom (top-middle) -->
-        <rect x="295" y="44" width="122" height="92" fill="#d9eef5" stroke="#222" stroke-width="4"/>
-        <text x="356" y="84" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#1b1d1b">Bathroom</text>
-        <text x="356" y="100" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.5" fill="#444">2.31 x 1.86 m</text>
-        <rect x="310" y="114" width="90" height="18" rx="4" fill="#fbeae8" stroke="#a63228" stroke-width="1"/>
-        <text x="355" y="127" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#a63228">Door CLOSED</text>
+        <rect x="432" y="42" width="182" height="146" fill="#d9eef5" stroke="#222" stroke-width="5"/>
+        <line x1="502" y1="42" x2="556" y2="42" stroke="#245c94" stroke-width="6"/>
+        <text x="523" y="96" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#1b1d1b">Bathroom</text>
+        <text x="523" y="118" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14" fill="#444">2.31 x 1.86 m</text>
+        <rect x="460" y="148" width="126" height="26" rx="5" fill="#fbeae8" stroke="#a63228" stroke-width="1.5"/>
+        <text x="523" y="166" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#a63228">Door CLOSED</text>
 
         <!-- Bedroom 2 (top-right) -->
-        <rect x="417" y="44" width="198" height="136" fill="#f5e6b8" stroke="#222" stroke-width="4"/>
-        <text x="516" y="76" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="700" fill="#1b1d1b">Bedroom 2</text>
-        <text x="516" y="93" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" fill="#333">3.75 x 2.82 m</text>
-        <text x="516" y="109" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#245c94">10.6 m2 | 33.8 m3</text>
-        <!-- Bedroom 2 optional dual-split indoor head -->
-        <rect x="448" y="164" width="54" height="12" rx="2" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.2"/>
-        <text x="508" y="174" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#6d28d9">Opt. 2nd head</text>
+        <rect x="614" y="42" width="286" height="216" fill="#f5e6b8" stroke="#222" stroke-width="5"/>
+        <line x1="700" y1="42" x2="796" y2="42" stroke="#245c94" stroke-width="6"/>
+        <rect x="876" y="44" width="22" height="26" fill="#222"/>
+        <text x="764" y="106" text-anchor="middle" font-family="system-ui,sans-serif" font-size="19" font-weight="700" fill="#1b1d1b">Bedroom 2</text>
+        <text x="764" y="130" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15.5" fill="#333">3.75 x 2.82 m</text>
+        <text x="764" y="154" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15" font-weight="700" fill="#245c94">10.6 m2 | 33.8 m3</text>
+        <!-- Optional 2nd indoor head inside Bedroom 2 -->
+        <rect x="748" y="236" width="84" height="16" rx="3" fill="#7c3aed" stroke="#4c1d95" stroke-width="1.5"/>
+        <text x="790" y="228" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#6d28d9">Opt. 2nd head</text>
 
-        <!-- Hallway (L-shape) -->
-        <polygon points="295,136 417,136 417,180 385,180 385,260 398,274 342,302 295,248" fill="#d8c3a8" stroke="#222" stroke-width="3.5"/>
-        <text x="344" y="182" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#1b1d1b">Hallway</text>
-        <text x="344" y="197" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#333">~6.5 m2</text>
-        <text x="344" y="210" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#333">~20.8 m3</text>
+        <!-- Hallway (center) -->
+        <polygon points="432,188 614,188 614,258 568,258 568,435 588,475 518,500 482,416 432,416" fill="#d8c3a8" stroke="#222" stroke-width="5"/>
+        <text x="488" y="280" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#1b1d1b">Hallway</text>
+        <text x="488" y="301" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" fill="#333">~6.5 m2</text>
+        <text x="488" y="318" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" fill="#333">~20.8 m3</text>
 
         <!-- Cupboard -->
-        <polygon points="295,248 342,248 358,284 312,304 295,268" fill="#e6e1d8" stroke="#222" stroke-width="2.5"/>
-        <text x="323" y="276" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" fill="#444">Cupb.</text>
+        <polygon points="432,416 482,416 518,500 456,532 432,486" fill="#e6e1d8" stroke="#222" stroke-width="3.5"/>
+        <text x="467" y="472" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#444">Cupb.</text>
 
-        <!-- Bedroom 1 (bottom angled) -->
-        <polygon points="166,306 312,304 398,274 496,422 272,482" fill="#f5e6b8" stroke="#222" stroke-width="4"/>
-        <text x="330" y="380" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#1b1d1b">Bedroom 1 (Main)</text>
-        <text x="330" y="398" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" fill="#333">4.80 x 3.51 m</text>
-        <text x="330" y="415" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="600" fill="#245c94">16.9 m2 | 53.9 m3</text>
+        <!-- ================= COMMON STAIRCASE & LANDING (x=568..900, y=258..435) ================= -->
+        <rect x="568" y="258" width="332" height="177" fill="#e5e7eb" stroke="#374151" stroke-width="4"/>
+        <!-- Architectural stair treads (right side of stairwell) -->
+        <g stroke="#9ca3af" stroke-width="1.5">
+          <line x1="760" y1="262" x2="760" y2="431"/>
+          <line x1="782" y1="262" x2="782" y2="431"/>
+          <line x1="804" y1="262" x2="804" y2="431"/>
+          <line x1="826" y1="262" x2="826" y2="431"/>
+          <line x1="848" y1="262" x2="848" y2="431"/>
+          <line x1="870" y1="262" x2="870" y2="431"/>
+          <line x1="760" y1="346" x2="896" y2="346" stroke="#6b7280" stroke-width="2.5"/>
+        </g>
+        <!-- Stair direction arrow -->
+        <line x1="775" y1="305" x2="880" y2="305" stroke="#6b7280" stroke-width="2"/>
+        <polygon points="884,305 872,299 872,311" fill="#6b7280"/>
+        <rect x="582" y="276" width="170" height="58" rx="5" fill="#ffffff" fill-opacity="0.9" stroke="#6b7280" stroke-width="1.2"/>
+        <text x="667" y="297" text-anchor="middle" font-family="system-ui,sans-serif" font-size="14.5" font-weight="700" fill="#1f2937">Common Staircase</text>
+        <text x="667" y="314" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5" fill="#4b5563">&amp; Landing (Shared</text>
+        <text x="667" y="328" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5" fill="#4b5563">Common Parts)</text>
 
-        <!-- Bedroom 1 Sash Window on void wall -->
-        <line x1="436" y1="331" x2="472" y2="386" stroke="#245c94" stroke-width="6"/>
-        <text x="482" y="366" font-family="system-ui,sans-serif" font-size="10" fill="#245c94">Void window</text>
+        <!-- Flat Entrance Door on x=568 (y=324..382) -->
+        <line x1="568" y1="324" x2="568" y2="382" stroke="#ffffff" stroke-width="7"/>
+        <line x1="568" y1="382" x2="528" y2="344" stroke="#a63228" stroke-width="3"/>
+        <path d="M 528,344 A 55,55 0 0,1 568,324" fill="none" stroke="#a63228" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <rect x="576" y="346" width="114" height="36" rx="4" fill="#fbeae8" stroke="#a63228" stroke-width="1.2"/>
+        <text x="633" y="362" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#a63228">Flat Entrance</text>
+        <text x="633" y="376" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" fill="#a63228">(Door CLOSED)</text>
 
-        <!-- Bedroom 1 Open Door gap + yellow highlight -->
-        <line x1="358" y1="288" x2="394" y2="275" stroke="#ffffff" stroke-width="6"/>
-        <line x1="358" y1="288" x2="394" y2="275" stroke="#225c3e" stroke-width="2" stroke-dasharray="4,3"/>
-        <rect x="288" y="308" width="58" height="15" rx="3" fill="#ffffff" fill-opacity="0.92" stroke="#225c3e" stroke-width="0.8"/>
-        <text x="317" y="319" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#225c3e">Door OPEN</text>
+        <!-- ================= INNER VOID (Strictly BELOW y=435 horizontal boundary from kink!) ================= -->
+        <polygon points="568,435 900,435 900,674 722,674 588,475" fill="#eef6f1"/>
+        <!-- Open outer boundaries of the void (dashed green) -->
+        <polyline points="900,435 900,674 722,674" fill="none" stroke="#225c3e" stroke-width="2.2" stroke-dasharray="7,5"/>
+        <!-- Bold HORIZONTAL VOID BOUNDARY LINE from kink (568,435) to (900,435) -->
+        <line x1="568" y1="435" x2="900" y2="435" stroke="#1b1d1b" stroke-width="5.5"/>
+        <circle cx="568" cy="435" r="6" fill="#d97706" stroke="#1b1d1b" stroke-width="2"/>
+        <rect x="582" y="422" width="166" height="24" rx="4" fill="#fef3c7" stroke="#b45309" stroke-width="1.3"/>
+        <text x="665" y="438" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#92400e">Void boundary (from kink)</text>
 
-        <!-- Bedroom 2 Open Door gap -->
-        <line x1="417" y1="142" x2="417" y2="174" stroke="#ffffff" stroke-width="6"/>
-        <line x1="417" y1="142" x2="417" y2="174" stroke="#225c3e" stroke-width="2" stroke-dasharray="4,3"/>
-        <rect x="424" y="128" width="58" height="15" rx="3" fill="#ffffff" fill-opacity="0.92" stroke="#225c3e" stroke-width="0.8"/>
-        <text x="453" y="139" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#225c3e">Door OPEN</text>
+        <text x="792" y="536" text-anchor="middle" font-family="system-ui,sans-serif" font-size="17" font-weight="700" fill="#225c3e">INNER VOID</text>
+        <text x="792" y="558" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" fill="#225c3e">(open sky over ground-floor roof;</text>
+        <text x="792" y="576" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" fill="#225c3e">Flat C bedroom window above)</text>
 
-        <!-- Indoor Unit Option A (90 cm strip on void wall) -->
-        <rect x="401" y="294" width="11" height="36" rx="2" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.2" transform="rotate(-33 406 312)"/>
-        <line x1="415" y1="316" x2="482" y2="330" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="3,2"/>
-        <rect x="482" y="319" width="112" height="18" rx="3" fill="#ffffff" fill-opacity="0.95" stroke="#b91c1c" stroke-width="0.9"/>
-        <text x="538" y="331" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#b91c1c">Opt A (90 cm strip)</text>
+        <!-- ================= BEDROOM 1 (bottom angled, 4.80 x 3.51 m) ================= -->
+        <polygon points="238,628 588,475 722,674 392,842" fill="#f5e6b8" stroke="#222" stroke-width="5"/>
+        <!-- Bedroom 1 Windows -->
+        <line x1="645" y1="560" x2="696" y2="636" stroke="#245c94" stroke-width="7"/>
+        <line x1="294" y1="706" x2="348" y2="780" stroke="#245c94" stroke-width="7"/>
+        <!-- Wardrobes & chimney breast on bottom wall -->
+        <polygon points="392,842 512,781 495,753 374,815" fill="#d6d3cd" stroke="#666" stroke-width="1.5"/>
+        <polygon points="598,737 722,674 707,647 583,710" fill="#d6d3cd" stroke="#666" stroke-width="1.5"/>
+        <text x="480" y="646" text-anchor="middle" font-family="system-ui,sans-serif" font-size="19" font-weight="700" fill="#1b1d1b">Bedroom 1 (Main)</text>
+        <text x="480" y="670" text-anchor="middle" font-family="system-ui,sans-serif" font-size="16" fill="#333">4.80 x 3.51 m</text>
+        <text x="480" y="694" text-anchor="middle" font-family="system-ui,sans-serif" font-size="15.5" font-weight="700" fill="#245c94">16.9 m2 | 53.9 m3</text>
+        <text x="720" y="618" font-family="system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#245c94">Void window</text>
 
-        <!-- Indoor Unit Option B (ABOVE Bedroom 1 door) -->
-        <rect x="358" y="285" width="38" height="10" rx="2" fill="#245c94" stroke="#1e3a5f" stroke-width="1.2" transform="rotate(-19 377 290)"/>
-        <rect x="190" y="336" width="152" height="17" rx="3" fill="#ffffff" fill-opacity="0.92" stroke="#245c94" stroke-width="0.9"/>
-        <text x="266" y="348" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#245c94">Opt B: Above door (best fit)</text>
-        <line x1="342" y1="336" x2="372" y2="298" stroke="#245c94" stroke-width="1.3" stroke-dasharray="3,2"/>
+        <!-- Bedroom 1 Door (OPEN) along (528,501)-(582,478) -->
+        <line x1="528" y1="501" x2="582" y2="478" stroke="#ffffff" stroke-width="8"/>
+        <line x1="528" y1="501" x2="582" y2="478" stroke="#225c3e" stroke-width="2.5" stroke-dasharray="5,4"/>
+        <rect x="462" y="534" width="90" height="22" rx="4" fill="#ffffff" fill-opacity="0.94" stroke="#225c3e" stroke-width="1.2"/>
+        <text x="507" y="549" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#225c3e">Door OPEN</text>
 
-        <!-- Inner Void Region -->
-        <polygon points="392,184 615,184 615,342 480,342 408,266 392,256" fill="#eef6f1" stroke="#225c3e" stroke-width="1.5" stroke-dasharray="5,4"/>
-        <text x="530" y="214" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#225c3e">Inner Void</text>
-        <text x="530" y="229" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#225c3e">(over ground-floor roof;</text>
-        <text x="530" y="242" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" fill="#225c3e">Flat C bedroom above)</text>
+        <!-- Bedroom 2 Door (OPEN) along x=614, y=194..252 -->
+        <line x1="614" y1="194" x2="614" y2="252" stroke="#ffffff" stroke-width="8"/>
+        <line x1="614" y1="194" x2="614" y2="252" stroke="#225c3e" stroke-width="2.5" stroke-dasharray="5,4"/>
+        <rect x="626" y="182" width="90" height="22" rx="4" fill="#ffffff" fill-opacity="0.94" stroke="#225c3e" stroke-width="1.2"/>
+        <text x="671" y="197" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#225c3e">Door OPEN</text>
 
-        <!-- Outdoor Condenser (Green box in void) -->
-        <rect x="424" y="274" width="18" height="44" rx="3" fill="#225c3e" stroke="#123824" stroke-width="1.5" transform="rotate(-33 433 296)"/>
-        <text x="458" y="278" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" fill="#225c3e">Outdoor unit</text>
-        <text x="458" y="291" font-family="system-ui,sans-serif" font-size="9.5" fill="#225c3e">(mount LOW below sill)</text>
+        <!-- Indoor Unit Option A (Red - 90 cm strip on Bedroom 1 void wall) -->
+        <rect x="605" y="486" width="14" height="58" rx="3" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5" transform="rotate(-34 612 515)"/>
+        <line x1="598" y1="534" x2="554" y2="578" stroke="#b91c1c" stroke-width="1.6" stroke-dasharray="4,3"/>
+        <rect x="448" y="574" width="138" height="24" rx="4" fill="#ffffff" fill-opacity="0.95" stroke="#b91c1c" stroke-width="1.2"/>
+        <text x="517" y="590" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#b91c1c">Opt A (90 cm strip)</text>
 
-        <!-- Dual-Split Bonus Pipe Path along Void Exterior Wall to Bedroom 2 -->
-        <path d="M 426,276 L 395,250 L 395,188 L 474,188 L 474,178" fill="none" stroke="#7c3aed" stroke-width="2.6" stroke-dasharray="6,4"/>
-        <text x="492" y="198" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" fill="#6d28d9">~4-5 m dual-split pipe</text>
+        <!-- Indoor Unit Option B (Blue - directly ABOVE Bedroom 1 door) -->
+        <rect x="526" y="486" width="56" height="14" rx="3" fill="#245c94" stroke="#102a43" stroke-width="1.5" transform="rotate(-23 554 493)"/>
+        <line x1="528" y1="506" x2="430" y2="574" stroke="#245c94" stroke-width="1.6" stroke-dasharray="4,3"/>
+        <rect x="292" y="574" width="150" height="24" rx="4" fill="#ffffff" fill-opacity="0.95" stroke="#245c94" stroke-width="1.2"/>
+        <text x="367" y="590" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" font-weight="700" fill="#245c94">Opt B: Above door (best)</text>
 
-        <!-- Open-Door Single-Split Airflow Arrows (Bed 1 -> Hall -> Bed 2) -->
-        <path d="M 380,310 C 378,278 360,255 366,225 C 372,195 384,162 438,158" fill="none" stroke="#0284c7" stroke-width="3" stroke-dasharray="7,4"/>
-        <polygon points="444,158 433,152 434,164" fill="#0284c7"/>
+        <!-- ================= PATH 2: Dual-Split via Common Staircase (Purple dashed, 2 drills) ================= -->
+        <path d="M 650,470 L 764,470 L 764,435 L 764,252" fill="none" stroke="#7c3aed" stroke-width="3.5" stroke-dasharray="8,5"/>
+        <!-- Two drill points (void -> staircase, staircase -> Bed 2) -->
+        <circle cx="764" cy="435" r="5.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
+        <circle cx="764" cy="258" r="5.5" fill="#7c3aed" stroke="#ffffff" stroke-width="1.5"/>
+        <rect x="706" y="376" width="186" height="36" rx="4" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.2"/>
+        <text x="799" y="392" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.2" font-weight="700" fill="#6d28d9">Purple: drill void -&gt; stair -&gt; Bed 2</text>
+        <text x="799" y="406" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10.2" fill="#6d28d9">(Common Parts + fire-stopping)</text>
+
+        <!-- Outdoor Condenser (Green box in Inner Void, drawn cleanly above pipe start) -->
+        <rect x="628" y="466" width="22" height="62" rx="4" fill="#225c3e" stroke="#123824" stroke-width="2" transform="rotate(-34 639 497)"/>
+        <rect x="668" y="478" width="166" height="38" rx="5" fill="#ffffff" fill-opacity="0.95" stroke="#225c3e" stroke-width="1.3"/>
+        <text x="751" y="495" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#225c3e">Outdoor unit (void)</text>
+        <text x="751" y="510" text-anchor="middle" font-family="system-ui,sans-serif" font-size="12" fill="#225c3e">Mount LOW below sill</text>
+
+        <!-- ================= PATH 1: Open-Door Single-Split Airflow (Blue dashed) ================= -->
+        <path d="M 556,515 C 538,470 520,410 518,355 C 516,295 548,224 630,222" fill="none" stroke="#0284c7" stroke-width="4" stroke-dasharray="9,6"/>
+        <polygon points="638,222 622,214 622,230" fill="#0284c7"/>
         <!-- Transfer Fan marker in Hallway -->
-        <circle cx="370" cy="236" r="11" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
-        <text x="370" y="240" text-anchor="middle" font-family="system-ui,sans-serif" font-size="9" font-weight="700" fill="#0369a1">FAN</text>
+        <circle cx="518" cy="368" r="18" fill="#e0f2fe" stroke="#0284c7" stroke-width="2.2"/>
+        <text x="518" y="373" text-anchor="middle" font-family="system-ui,sans-serif" font-size="11.5" font-weight="700" fill="#0369a1">FAN</text>
 
-        <!-- Bottom Legend -->
-        <rect x="16" y="454" width="608" height="38" rx="6" fill="#f8f7f4" stroke="#dedbd2" stroke-width="1"/>
-        <text x="26" y="470" font-family="system-ui,sans-serif" font-size="9.5" fill="#1b1d1b"><tspan font-weight="700" fill="#0284c7">Blue dashed:</tspan> Single-split open-door airflow (use quiet hallway fan to clear 1.2 m door headers).</text>
-        <text x="26" y="484" font-family="system-ui,sans-serif" font-size="9.5" fill="#1b1d1b"><tspan font-weight="700" fill="#6d28d9">Purple dashed:</tspan> Dual-split option - 1 outdoor box pipes ~4-5 m along void wall to Bed 2 (doors stay closed).</text>
+        <!-- ================= PATH 3: Dual-Split INSIDE Own Flat Hallway (Teal dotted, avoids staircase!) ================= -->
+        <path d="M 622,482 L 576,464 L 552,448 L 552,208 L 622,208" fill="none" stroke="#0f766e" stroke-width="3.2" stroke-dasharray="3,4"/>
+        <circle cx="576" cy="464" r="4.5" fill="#0f766e" stroke="#ffffff" stroke-width="1.2"/>
+
+        <!-- ================= BOTTOM LEGEND ================= -->
+        <rect x="20" y="856" width="905" height="62" rx="8" fill="#f8f7f4" stroke="#dedbd2" stroke-width="1.5"/>
+        <text x="34" y="876" font-family="system-ui,sans-serif" font-size="13" fill="#1b1d1b"><tspan font-weight="700" fill="#0284c7">Blue dashed:</tspan> Single-split open-door airflow (Bedroom 1 -&gt; Hallway + quiet FAN -&gt; Bedroom 2; other doors closed).</text>
+        <text x="34" y="894" font-family="system-ui,sans-serif" font-size="13" fill="#1b1d1b"><tspan font-weight="700" fill="#6d28d9">Purple dashed:</tspan> Dual-split crossing Common Staircase (2 wall drills: void -&gt; stairwell -&gt; Bed 2; needs Common Parts consent + fire collars).</text>
+        <text x="34" y="912" font-family="system-ui,sans-serif" font-size="13" fill="#1b1d1b"><tspan font-weight="700" fill="#0f766e">Teal dotted:</tspan> Better dual-split pipe route - enters your flat once at Bed 1 corner and runs ~3.5 m high inside your OWN Hallway to Bed 2.</text>
       </svg>
-      <figcaption><strong>Clean Floorplan &amp; Airflow Schematic:</strong> Shows Bedroom 1 (53.9 m3), Hallway (~20.8 m3), Bedroom 2 (33.8 m3), indoor options A &amp; B, open-door cooling airflow, and how the same inner void wall wraps straight onto Bedroom 2.</figcaption>
+      <figcaption><strong>Accurate Flat Schematic (traced 1:1 from your floorplan &amp; lease plan):</strong> Shows the enclosed <strong>Common Staircase &amp; Landing</strong> right outside your flat entrance door, the <strong>horizontal void boundary</strong> originating from the kink on the entrance wall, the open triangular <strong>Inner Void</strong> below it, and both dual-split routing options.</figcaption>
     </figure>
 
     <figure class="fig-card">
@@ -702,8 +765,12 @@
     </ul>
   </div>
 
-  <h3>Wait: Look at the Floorplan - A Dual-Split (1 Outdoor Unit -> 2 Indoor Heads) Is Surprisingly Easy Here!</h3>
-  <p>Trace the outside wall of your <strong>Inner Void</strong> on the floorplan above (purple dashed line): the same exterior void wall runs directly from Bedroom 1, past the outside of the Hallway (~2.5 m), straight onto the exterior wall of <strong>Bedroom 2</strong> (~4-5 m total external pipe run). That means <strong>ONE single outdoor condenser</strong> in the exact same void spot can run <strong>two separate whisper-quiet indoor heads</strong> (3.5 kW in Bedroom 1 + 2.0 or 2.5 kW in Bedroom 2) - with the exact same ONE Camden planning application, ONE BS 4142 acoustic report, ONE acoustic enclosure, and ONE freeholder consent!</p>
+  <h3>Alternative: Dual-Split (1 Outdoor Unit -> 2 Indoor Heads) &amp; the Common Staircase Pipe Route</h3>
+  <p>Because the <strong>Common Staircase &amp; Landing</strong> sits directly between the Inner Void and Bedroom 2 (with the horizontal void boundary wall starting from the kink next to your entrance door), Bedroom 2 does <strong>not</strong> open directly onto the void. If you consider a <strong>2-head dual-split</strong> (one outdoor box feeding 3.5 kW in Bedroom 1 + 2.0/2.5 kW in Bedroom 2), there are two ways to run the second refrigerant pipe:</p>
+  <ul>
+    <li><strong>Route 1 (Purple dashed - across the Common Staircase):</strong> Drill from the void through the horizontal staircase wall into the shared stairwell, cross ~2-3 m, and drill through Bedroom 2's wall. <em>Major watchout:</em> the staircase is <strong>Landlord's Common Parts</strong> and a protected fire escape route - expect extra freeholder scrutiny plus mandatory <strong>fire-rated intumescent pipe collars / fire-rated boxing</strong> at both penetrations.</li>
+    <li><strong>Route 2 (Teal dotted - 100% INSIDE your own flat - much easier!):</strong> Bring both pipe sets through ONE core hole into your own flat at the Bedroom 1 / Hallway corner, then run slim white high-level trunking (~3.5 m) straight along your <strong>own Hallway ceiling/cornice</strong> into Bedroom 2 above its doorway - <strong>zero penetration of the Common Staircase</strong>! (Condensate from Bedroom 2 either uses a whisper-quiet mini pump or drains horizontally into the Bathroom waste right behind Bedroom 2's left wall.)</li>
+  </ul>
 
   <div class="table-wrap">
     <table>
@@ -750,13 +817,13 @@
           <td><strong>18 - 19 dB(A)</strong> in BOTH bedrooms</td>
           <td><strong>MXZ-2F53VF: 800 x 285 x 550 mm, 37 kg, 46 dB(A)!</strong><br><span class="small">Same compact box &amp; noise as a 3.5 kW single split!</span></td>
           <td><strong>GBP 2,900 - 3,900</strong><br><span class="small">(+GBP 800-1,200 over 5 kW single split)</span></td>
-          <td><span class="badge b-green">Strongest 2-bedroom engineering choice</span> - <strong>doors stay CLOSED</strong>, independent temperatures, 18-19 dB in both rooms, AND <strong>MXZ-2F53VF is 6 dB quieter outdoors than the AY50 single split!</strong> Same single Camden planning application &amp; acoustic box (just adds ~4-5 m external void trunking into Bedroom 2).</td>
+          <td><span class="badge b-green">Strongest 2-bedroom engineering choice</span> - <strong>doors stay CLOSED</strong>, independent temperatures, 18-19 dB in both rooms, AND <strong>MXZ-2F53VF is 6 dB quieter outdoors than the AY50 single split!</strong> Same single Camden planning application &amp; acoustic box (route 2nd pipe ~3.5 m high inside your own Hallway to avoid penetrating the Common Staircase).</td>
         </tr>
       </tbody>
     </table>
   </div>
 
-  <p class="small"><strong>Bottom line on cooling both bedrooms:</strong> Because Camden's fixed compliance costs (planning + TM59 + BS 4142 + acoustic box + licence = ~GBP 3,000-5,000+) are identical for 1 outdoor unit whether it feeds 1 or 2 indoor heads, ask your shortlisted installers to quote <strong>both</strong> (a) a single <strong>Daikin Perfera FTXM50A (5.0 kW)</strong> in Bedroom 1 and (b) a <strong>Mitsubishi MXZ-2F53VF / Daikin 2MXM50A dual-split</strong> feeding Bedroom 1 + Bedroom 2 along the void wall. Seeing the real GBP 900-1,300 difference side-by-side makes the decision easy.</p>
+  <p class="small"><strong>Bottom line on cooling both bedrooms:</strong> Because Camden's fixed compliance costs (planning + TM59 + BS 4142 + acoustic box + licence = ~GBP 3,000-5,000+) are identical for 1 outdoor unit whether it feeds 1 or 2 indoor heads, ask your shortlisted installers to quote <strong>both</strong> (a) a single <strong>Daikin Perfera FTXM50A (5.0 kW)</strong> in Bedroom 1 and (b) a <strong>Mitsubishi MXZ-2F53VF / Daikin 2MXM50A dual-split</strong> feeding Bedroom 1 + Bedroom 2 via your own internal Hallway (avoiding the Common Staircase). Seeing the real GBP 900-1,300 difference side-by-side makes the decision easy.</p>
 </section>
 
 <!-- ===================================================================== -->
@@ -1511,7 +1578,7 @@
           <td><strong>4</strong></td>
           <td><strong>Final site checks (dimensions &amp; floorplan sizing done!):</strong> Do the 5-second knock test on the white exterior wall below 240 cm (solid render vs hollow), measure the exterior void width across to the opposite wall (target &gt;= 1.0-1.5 m), check curtain pole clearance if considering Option A, and snap a fuse board photo.</td>
           <td><span class="badge b-amber">You do (5 mins)</span></td>
-          <td>Confirms whether outdoor unit mounts low on brick behind render (or flat-roof pads) and whether a dual-split void pipe run to Bedroom 2 is clear.</td>
+          <td>Confirms whether outdoor unit mounts low on brick behind render (or flat-roof pads) and whether a dual-split internal hallway pipe route to Bedroom 2 is straightforward.</td>
         </tr>
         <tr>
           <td><strong>5</strong></td>
